@@ -491,7 +491,7 @@ https://cdn4.yayin.com.tr/kntv/video.m3u8
 #EXTINF:-1 tvg-logo="http://team.ga/images/chIcons/2957.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", Könül music
 https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pXQ8b7b4/icon.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", Ayaz TV
-http://s2.00x00.es/20913/index.m3u8?token=4913C457E8DE
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pTRPMbdh/In-Shot-20250303-143546125.png",MAHNI TV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://mahnitvonline.xyz/mahnitv/index.m3u8

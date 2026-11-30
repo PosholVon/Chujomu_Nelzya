@@ -509,17 +509,12 @@ https://cdn4.yayin.com.tr/musicplus/video.m3u8
 #EXTINF:-1 tvg-logo="http://team.ga/images/chIcons/2556.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", Music AZ HIT
 https://cdn4.yayin.com.tr/musicazhit/video.m3u8
 #EXTINF:-1 tvg-logo="https://static.tildacdn.com/tild6532-3636-4163-a164-353430643662/RMP_LOGO_BLACK.png",Russian Music
-
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/6prVYgqM/tmbtaz-png.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", TMB TV
-
 #EXTINF:-1 tvg-logo="https://yoda.az/logos/tmb.png",TMB tr
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://erlyvideo.izone.az:80/tmb/mono.m3u8
 #EXTINF:-1 tvg-id="VostokTV.ru" tvg-logo="https://i.imgur.com/X1RysL8.png" tvg-name="Восток ТВ" group-title="🇦🇿 Azərbaycan 🇦🇿",Vostok TV [720x576]
 #EXTVLCOPT:http-user-agent=Donate BTC bc1q2zucynhgqfznfhk48r6ewlmk55z5sw38mqaffe
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
-
 #EXTINF:-1 tvg-id="AzStarTV.ca@SD" tvg-logo="https://i.imgur.com/di3XX5L.png" , AzStar
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://live.azstartv.com/azstar/azstar_720p/tracks-v1a1/mono.m3u8
@@ -556,10 +551,10 @@ http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 
 #EXTINF:-1 tvg-name="ATV VIVACE",ATV VIVACE
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-http://s2.00x00.es/11938/index.m3u8?token=4913C457E8DE
+
 #EXTINF:-1 tvg-logo="http://epg.one/img2/9136.png", KATV1 AZ
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-http://s2.00x00.es/11941/index.m3u8?token=4913C457E8DE
+
 #EXTINF:-1 tvg-logo="http://epg.one/img2/2552.png", ARB Güneş
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://erlyvideo.izone.az:80/arbgunesh/mono.m3u8
@@ -626,29 +621,13 @@ http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1  group-title="🇦🇿 Azərbaycan 🇦🇿"  tvg-id="no_epg_mult"  tvg-logo="https://pic.rtbcdn.ru/video/2024-12-17/a0/43/a043f227f5730b843bc9bb827bce8bde.jpg?width=500" ,Mr.Bean Cartoonᴴᴰ
 https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=Mc7fgOzI6ZPVFjFNmO4mtw&e=2065265033&scheme=https
 
-
-#EXTINF:-1 tvg-logo="http://epg.one/img2/9130.png", ATV Vivace AZ
-#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/RCWDXCBG/VIP-TV-LOGO-FULL.png", VIP TV
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WpQsbxbw/S-hiyy-TV.png", Səhiyyə Tv
-#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://185.32.44.154/sehiyye/index.m3u8
 #EXTINF:-1 tvg-logo="http://epg.one/img2/2636.png", CBC Sport
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://flussonic.izone.az:80/cbcsporthd/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Zq8nBTCX/15235-removebg-preview.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SPORT TV
-http://s2.00x00.es/11944/index.m3u8?token=4913C457E8DE
-#EXTINF:-1 tvg-name="Sport TV 2 AZ" ,Sport TV 2 AZ
-#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-http://s2.00x00.es/11942/index.m3u8?token=4913C457E8DE
-#EXTINF:-1 tvg-name="TVNet Sport",TVNet Sport
-#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-http://s2.00x00.es/11943/index.m3u8?token=4913C457E8DE
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/%C4%B0dman_TV_logo.png",Idman tv(yoda.az)
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-http://s2.00x00.es/11446/index.m3u8?token=4913C457E8DE
+http://flussonic.izone.az:80/idmanaz/index.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/KYvDsfdB/logo.png" group-title="🇦🇿 Azərbaycan 🇦🇿",VİLAYƏT TV 
 https://nl.livekadeh.com/hls2/vilayet.m3u8
 
@@ -671,6 +650,173 @@ https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/vH9SPRdK/In-Shot-20260211-200753518.png" group-title="🇦🇿 Azərbaycan 🇦🇿",Sahand TV 
 https://ncdn.telewebion.ir/sahand/live/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/aztv.svg", AZTV
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/aztv/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/itv.png", İctimai TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/ictimaitv/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/atv_l.svg", Azad Azərbaycan (ATV)
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/azadazerbaycan/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/xazar.png", Xəzər TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/xezertv/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/space.png", Space TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/spacetv/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/arb.svg", ARB
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/arb/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/dunyatv.png",Dunya tv
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/dunyatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/eltv_logo.png",El tv
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://85.132.53.162:1935/live/eltv/chunklist_w1594383415.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/arb24.svg", ARB24
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/arb24/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/bakutv.webp", Baku TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/real.svg", Real TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/realtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/medeniyyet.svg", Mədəniyyət TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/medeniyyet/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/cbc.svg", CBC Azerbaijan
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/cbc/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/gunesh.svg", ARB Günəş
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/arbgunesh/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/mtv.png",Muz Tv
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/muztvaz/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/rmb.png",Tmb az
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/tmbaz/index.m3u8
+#EXTINF:-1 tvg-logo="",Ayaz Tv
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:-1 tvg-logo="http://epg.one/img2/2636.png", CBC Sport
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/cbcsporthd/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/idman.svg", Idman TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
+http://185.32.44.154/idmanaz/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/aztv.svg", AZTV
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/aztv/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/itv.png", İctimai TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/ictimaitv/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/atv_l.svg", Azad Azərbaycan
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/azadazerbaycan/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/xazar.png", Xəzər TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/xezertv/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/space.png", Space TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/spacetv/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/arb.svg", ARB
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/arb/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/dunyatv.png",Dunya tv
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/dunyatv/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/eltv_logo.png",El tv
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/arb24.svg", ARB24
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/arb24/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/bakutv.webp", Baku TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+https://rtmp.baku.tv/hls/bakutv_480p.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/real.svg", Real TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/realtv/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/medeniyyet.svg", Mədəniyyət TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.32.44.154/medeniyyet/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/cbc.svg", CBC Azerbaijan
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/cbc/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/gunesh.svg", ARB Günəş
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/arbgunesh/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/mtv.png",Muz Tv
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/muztvaz/video.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/rmb.png",Tmb az
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/tmbaz/video.m3u8
+#EXTINF:-1 tvg-logo="",Ayaz Tv
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 tvg-logo="",KN Music
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="http://epg.one/img2/2636.png", CBC Sport
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/cbcsporthd/video.m3u8
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/idman.svg", Idman TV
+#EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
+http://185.118.50.218/idmanaz/video.m3u8
+
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/aztv.svg",aztv
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/aztv.svg",aztv
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/idman/stream4/stream.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/itv.png",ictimai
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/ictimai/stream6/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/itv.png",ictimai
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/ictimai/stream6/stream.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/xazar.png",xezer
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/xezer/stream/stream.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/space.png",space
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/arb.svg",arb
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/arb/stream5/stream.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/arb.svg",arb
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/arb/stream5/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/real.svg",real
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/realtv/stream2/stream.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/real.svg",real
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/realtv/stream2/index.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/arb24.svg",arb24
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/arb24/stream/stream.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/idman.svg",idman
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://operativmm.az/tvs/idman/stream4/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/xazar.png",xezer
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+#EXTINF:-1 tvg-logo="http://epg.one/img2/2636.png",cbc sport
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+#EXTINF:0 tvg-logo="https://i.postimg.cc/sXKD7VWt/In-Shot-20260610-202758292.png",aznews
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/chunklist_w317632102_b3628000_sleng.m3u8
 
 #EXTINF:0 tvg-id="50341" tvg-name="PlayerCınema Action" tvg-logo="https://img.catcast.tv/uploads/10022026/logos/50341-698b353944331.png" group-title="⚡️PLAYER TV🇦🇿DedMasterIPTV🇦🇿",PlayerCınema Action 1
 https://catcast.ismailturret.workers.dev/playercınema.m3u8

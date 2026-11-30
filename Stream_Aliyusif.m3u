@@ -98,7 +98,7 @@ https://pastebin.com/raw/m3UBDTLW
 
 #EXTINF:-1 tvg-logo="http://epg.one/img2/9128.png", ATV Cinema AZ
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-https://raw.githubusercontent.com/dedmasteriptv/ATV-Cinema/refs/heads/main/ATVCinema.m3u8
+https://raw.githubusercontent.com/PosholVon/VavooTurk/refs/heads/main/AtvCinema.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/0QrvfpL0/In-Shot-20250516-082658023.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TV1
 https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0QrvfpL0/In-Shot-20250516-082658023.png",TV1 HD
@@ -551,10 +551,10 @@ http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 
 #EXTINF:-1 tvg-name="ATV VIVACE",ATV VIVACE
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-
+https://raw.githubusercontent.com/PosholVon/VavooTurk/refs/heads/main/AtvVivace.m3u8
 #EXTINF:-1 tvg-logo="http://epg.one/img2/9136.png", KATV1 AZ
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-
+https://raw.githubusercontent.com/PosholVon/VavooTurk/refs/heads/main/KTV_az.m3u8
 #EXTINF:-1 tvg-logo="http://epg.one/img2/2552.png", ARB Güneş
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://erlyvideo.izone.az:80/arbgunesh/mono.m3u8

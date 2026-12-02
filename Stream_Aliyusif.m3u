@@ -104,9 +104,6 @@ https://pastebin.com/raw/m3UBDTLW
 https://raw.githubusercontent.com/PosholVon/VavooTurk/refs/heads/main/AtvCinema.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/0QrvfpL0/In-Shot-20250516-082658023.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TV1
 https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0QrvfpL0/In-Shot-20250516-082658023.png",TV1 HD
-#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-http://s2.00x00.es/21145/index.m3u8?token=4913C457E8DE
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FHF0YpJb/file-000000006df481f496a5477b2542bc47.png",RMB HD
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://185.118.50.218/tmbaz/video.m3u8
@@ -147,6 +144,27 @@ https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 tvg-logo="", Esma Tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://217.117.29.109/tv/hls/esmatv-esmatv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/jbdwiomt.png",DENGE MOVİES
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://zemmedya.com/free/hls/zem/Sarmedya__s1.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lw5wo0m1.png",FUSİON TV
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://supermedya.grubu.workers.dev/084952510aa/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/w0617e2g.png",SAD TV
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://mutluapk.xyz/hls/sadtv/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ce0fw23r.png",F SİNEMA
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://btc.zemmedya.online/hls/yayin/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lel5u5p4.png",KANAL F
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://supermedya.grubu.workers.dev/kanalfmedya/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/fvundzt6.png",F DİZİ
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://supermedya.grubu.workers.dev/tv7tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lel5u5p4.png",KANAL F (YEDEK)
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://catcast.ismailturret.workers.dev/51139.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KLhBkdx.png", cine 1
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8

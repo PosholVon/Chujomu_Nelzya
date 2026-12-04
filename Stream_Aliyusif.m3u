@@ -180,7 +180,9 @@ https://demiroren.daioncdn.net/wdaa1icvrx6m7uadvqs0dw/zalim_istanbul_dizi/playli
 https://demiroren.daioncdn.net/wdaa1icvrx6m7uadvqs0dw/tatli_intikam_dizi/playlist.m3u8?app=kanald_web&ce=3?=.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png" group-title="🇦🇿 Azərbaycan 🇦🇿", DIZI 3
 https://demiroren.daioncdn.net/wdaa1icvrx6m7uadvqs0dw/Siyah_beyaz_ask_dizi/playlist.m3u8?app=kanald_web&ce=3?=.m3u8
-
+#EXTINF:-1 tvg-logo="",DiziSmart_Premium
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://tinyurl.com/DiziSmart
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/VP-NLRX.png" group-title="🇦🇿 Azərbaycan 🇦🇿",RESURRECTİON CHANNEL
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/resurrection-channel-tv.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="🇦🇿 Azərbaycan 🇦🇿",YESILCAM 1 .G
@@ -472,7 +474,7 @@ https://catcast.ismailturret.workers.dev/alvinmusic.m3u8
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://catcast.ismailturret.workers.dev/viva-tvrussia.m3u8
 
-#EXTINF:-1 tvg-logo="https://knmusictv.com/wp-content/themes/tmbtvaz/img/tmbtv.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", KN music box
+#EXTINF:-1 tvg-logo="https://www.live.knmusictv.com/wp-content/themes/live.tv/logo1.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", KN music box
 https://cdn4.yayin.com.tr/kntv/video.m3u8
 #EXTINF:-1 tvg-logo="http://team.ga/images/chIcons/2957.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", Könül music
 https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
@@ -687,7 +689,7 @@ http://185.32.44.154/muztvaz/index.m3u8
 #EXTINF:-1 tvg-logo="https://yoda.az/logos/rmb.png",Tmb az
 #EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
 http://185.32.44.154/tmbaz/index.m3u8
-#EXTINF:-1 tvg-logo="",Ayaz Tv
+#EXTINF:-1 tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png",Ayaz Tv
 #EXTGRP:🇦🇿PEYK Azərbaycan 🇦🇿
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
 #EXTINF:-1 tvg-logo="http://epg.one/img2/2636.png", CBC Sport
@@ -745,10 +747,10 @@ http://185.118.50.218/muztvaz/video.m3u8
 #EXTINF:-1 tvg-logo="https://yoda.az/logos/rmb.png",Tmb az
 #EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
 http://185.118.50.218/tmbaz/video.m3u8
-#EXTINF:-1 tvg-logo="",Ayaz Tv
+#EXTINF:-1 tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png",Ayaz Tv
 #EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:-1 tvg-logo="",KN Music
+#EXTINF:-1 tvg-logo="https://www.live.knmusictv.com/wp-content/themes/live.tv/logo1.png",KN Music
 #EXTGRP:🇦🇿PEYK Azərbaycan 2🇦🇿
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://www.live.konultv.net/wp-content/themes/live.tv/tmbtv.png",Konul music
@@ -798,7 +800,9 @@ https://operativmm.az/tvs/arb24/stream/stream.m3u8
 #EXTINF:-1 tvg-logo="https://yoda.az/logos/idman.svg",idman
 #EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
 https://operativmm.az/tvs/idman/stream4/stream.m3u8
-
+#EXTINF:-1 tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png",Ayaz Tv
+#EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/360p/360p.m3u8
 #EXTINF:-1 tvg-logo="https://yoda.az/logos/xazar.png",xezer
 #EXTGRP:🇦🇿SAYT Azərbaycan 🇦🇿
 https://xezer.tvstream.az/hls/stream/main_stream.m3u8

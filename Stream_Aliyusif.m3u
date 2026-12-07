@@ -1,4 +1,4 @@
-o#EXTM3U
+#EXTM3U
 #EXTINF:-1 tvg-logo="http://epg.one/img2/2134.png", AzTv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://erlyvideo.izone.az:80/aztv/mono.m3u8
@@ -76,6 +76,9 @@ http://165.140.240.173/vibetvaz/stream.m3u8
 #EXTINF:0 tvg-logo="",Sima tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://a8.radyotelekom.com.tr:3377/stream/play.m3u8
+#EXTINF:0 tvg-logo="",KiniXit Azerbaycan 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/B6mXwfJs/1757189222142.png", TV 36
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://zemmedya.online/tv36/hls/yayin/index.m3u8

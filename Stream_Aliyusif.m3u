@@ -200,6 +200,14 @@ https://demiroren.daioncdn.net/wdaa1icvrx6m7uadvqs0dw/tatli_intikam_dizi/playlis
 https://demiroren.daioncdn.net/wdaa1icvrx6m7uadvqs0dw/Siyah_beyaz_ask_dizi/playlist.m3u8?app=kanald_web&ce=3?=.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/VP-NLRX.png" group-title="🇦🇿 Azərbaycan 🇦🇿",RESURRECTİON CHANNEL
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/resurrection-channel-tv.m3u8
+#EXTINF:0 tvg-logo="https://i.postimg.cc/m2ZsCQk4/In-Shot-20260927-212053834.png" group-title="🇦🇿 Azərbaycan 🇦🇿",EFSANE 1 
+http://94.130.11.12:8080/@Tv4Krestream/P5PDqBW9ySze/96572
+#EXTINF:0 tvg-logo="https://i.postimg.cc/m2ZsCQk4/In-Shot-20260927-212053834.png" group-title="🇦🇿 Azərbaycan 🇦🇿",EFSANE 2 
+http://94.130.11.12:8080/@Tv4Krestream/P5PDqBW9ySze/96573
+#EXTINF:0 tvg-logo="https://i.postimg.cc/m2ZsCQk4/In-Shot-20260927-212053834.png" group-title="🇦🇿 Azərbaycan 🇦🇿",EFSANE 3 
+http://94.130.11.12:8080/@Tv4Krestream/P5PDqBW9ySze/96574
+#EXTINF:0 tvg-logo="https://i.postimg.cc/m2ZsCQk4/In-Shot-20260927-212053834.png" group-title="🇦🇿 Azərbaycan 🇦🇿",EFSANE 4 
+http://94.130.11.12:8080/@Tv4Krestream/P5PDqBW9ySze/96575
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="🇦🇿 Azərbaycan 🇦🇿",YESILCAM 1 .G
 https://iptv.reeltu.com/vavoo?id=15843353838096cf65cb7d
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="🇦🇿 Azərbaycan 🇦🇿",YESILCAM 2 .G
@@ -1210,92 +1218,6 @@ https://load.prectv63.lol/hls/11/cdn1280/akkSCHsdIl3lVz9kVJMpWbz9M7TlZBmEKTkcHbM
 #EXTINF:-1 tvg-logo="https://a.prectv70.lol/uploads/cache/poster_thumb/uploads/jpg/b896c60d40caa89b7fe258c6d372ef73.jpg" group-title="Tüm Dizileri",Eşref Rüya - Sezon 2 - Bölüm 41 - m3u8
 #EXTVLCOPT:http-user-agent=okhttp/4.12.0
 https://load.prectv63.lol/hls/11/cdn1280/5MStAJA48SMVZZ9DJ97k58cxGDzsXuVX8VpsJ70U.mp4/index.m3u8
-
-#EXTINF:0 tvg-logo="https://i.postimg.cc/m2ZsCQk4/In-Shot-20260927-212053834.png" group-title="Live: Turkey",EFSANE 1 
-http://94.130.11.12:8080/@Tv4Krestream/P5PDqBW9ySze/96572
-#EXTINF:0 tvg-logo="https://i.postimg.cc/m2ZsCQk4/In-Shot-20260927-212053834.png" group-title="Live: Turkey",EFSANE 2 
-http://94.130.11.12:8080/@Tv4Krestream/P5PDqBW9ySze/96573
-#EXTINF:0 tvg-logo="https://i.postimg.cc/m2ZsCQk4/In-Shot-20260927-212053834.png" group-title="Live: Turkey",EFSANE 3 
-http://94.130.11.12:8080/@Tv4Krestream/P5PDqBW9ySze/96574
-#EXTINF:0 tvg-logo="https://i.postimg.cc/m2ZsCQk4/In-Shot-20260927-212053834.png" group-title="Live: Turkey",EFSANE 4 
-http://94.130.11.12:8080/@Tv4Krestream/P5PDqBW9ySze/96575
-
-#EXTINF:-1,CineWorld
-#EXTGRP:Live: Turkey
-http://138.226.249.33:8008/sunshine/D9CMGF0FrwJCJav1mWjTIr1fnGsPh0baHId-MjePKOGCE_MxTUivL8mOao4qMy7dk3P7c_0en7ACtfYRF-57s5bVnP4OUgJudKiNHYIkzeZrA1j01bSdm89ljaZwrv2ya_-Xa_Xc4L8hnUDRGwKfKwI3YBZ_tymfFXfUm__UkLAf_xUn8jZ5eepjaGCpjoaT5jyKbBmOJhDX6KDI0t6Muxm46IkAsCMQxVhLVNRsOWM8PS5MJk2c55IWz8CxVv94/hls/index.m3u8
-#EXTINF:-1,DiziSmart_Premium
-#EXTGRP:Live: Turkey
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/pKu3ZfBfmOX0JLLVHjccEDVbvgG-uWU-Ywb1FfgHAQCUg1Y0XI89ZE8s1e36Q0kDVNM9MscYLyS0YR7v0aucHLA5CfBNND1fPFWp9CrhZ2qAQQ026uTWdmnagu--vKKRTWW7_yqMlGPPZb7ctwxhkY7vYnko7A4uBGdoytau19IoTKbMUUpTqP2_8Pq-Q4R5skOH2ew2e22mr_G_JFbfHk6nE-A9Nq31LCEx2o9TSIqRtmmHcviR5ovtRhSbvOtD/hls/index.m3u8
-#EXTINF:-1,Bein Movies Turk
-#EXTGRP:Live: Turkey
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/i662Nbatd-jup3_dxiFdLxSmcz0VDGbQNdGzQtQdhsfU1n_HUHyTCP_9-KvWmWFsmqDLC3qkCfEXpQXHw-1jYMdEFVN49T6ALv-vPwE5PBsepRcJkS3i1qczJX_1VGvuXPmKJq8mQlum-dgIgik0t05K449kYz4rGI3EYEEBJi4aynNOnMn5Bkp6pxITPBEgaNQV4_Jv3MkFxwgYQHaw16jyeaMRuivy4-ag4cPMVhUe9M0SmfmO1DGue7a17Irl/hls/index.m3u8
-#EXTINF:-1,SL_Yesilcam-HD
-#EXTGRP:Live: Turkey
-http://31.43.191.202:8008/sunshine/V-wlWOLZM8fQgwIoF3P2j2UThWMxw5H14FgKPNxrTymr4SoH3aSWN1cQjJc_aE7V5NTbLMlwQj3U7gdlpxvrfFPXboE6SdWriG7Z7CijG-pk4K4jS5CO_nnMm8_K52P-JLoVjrjO3v8sDiimGRqexzaHiTKtyXu1B3USJ0NaDsCFr2Vv94TMJEFiI9YacnUJ_cEL7hoHbh3oH3WGvPwa3mrk6b9pfHLS9O1gSUQiQA-0IT9CDEYWMdLXVnRXhVsf/hls/index.m3u8
-#EXTINF:-1,Bein Series SCI-Fi
-#EXTGRP:Live: Turkey
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3_AnIsJJDIhG42GCWRuVr0QgdzxF-5FWzovDcFWF9uVrMahXi1BJunsP9CLOOIrtbJggkfG8w2sGqn0_XiAdSNI0aJHthATgEm8fJoGNROQ9ZK25izzbXmpI8NdBvWOTWWdA2uLGrRqAMu2Nnol0lDUCL-6kkFJuqg7uw9f4XKzWg-x2l-eoYsdMaCdp9I5ob2hrbFzRi7b7ZXF9_oXSHYRPQvFmrko8_k8NxjN_wQ59km142YD-lfmphF977Mo9/hls/index.m3u8
-#EXTINF:-1,FilmBox+
-#EXTGRP:Live: Turkey
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/13vTe_6CS0xgrZKuwGPkc7BKcB7o0vXAeOXXaCXHR3GmwwZz2ye9gB2IRF1Dc6TxV2H1etIqsNEVkVIKUPMr-_Wrnum2tpx5Z22OaTSTfu9CPuXse2PN8VHi-OFzDXxsO1CaOkhaJ8t6fPE9PR62F1uSqqKUWEvkP4-ygxLJ-OtmmYxlJJHTKHUa6M_nvLl2ExT5U13HlARlAf_jb6fLxd1zAfqiea7-M1kl77xNbSz-gWRTUrQf8EdUOq6LX9CB/hls/index.m3u8
-#EXTINF:-1,Fix Sinema
-#EXTGRP:Live: Turkey
-http://31.43.191.202:8008/sunshine/8lOi3rZK-P4uKTkI_3FjqeSulh_oRF1YE1Il1neFk6J8OfuPj7Xs0FYJkJr1dLngrvVJR_qDJ7E2XxACGzL4ON5F1QCu68PkbhDhRnIq-S0_EOlVlf0Zq_Zy4kP5JalAHNwD9Aq0Y4bMDUCwO-A__e_2sHT6J62RYiYltdEr2NrsstBehHkK_Q3ov1IdxrD2Ik79lOpCJDKfTzElkd9UTo3f0COIPwtZqAelLtNqWe2h_Z45E4aSCr2pUU2T8ppb/hls/index.m3u8
-#EXTINF:-1,Fix Sinema Fantastik
-#EXTGRP:Live: Turkey
-http://31.43.191.202:8008/sunshine/HU5glGkZ09bbuQEDWDy9qe7iFf8DmP6L5lXz1oc_IOerKO1UZs2UEPY0X2uXmo-JBSj3Bqi0qlZLpX1LyCqoQET6GMokqcKqe8z6V20r_eiZ1kHixt-xz0nadCT3ML-JnikodG7xeqXbwREV8wFHgic0jtZ6qLm9oYUaXmv-CxoQ7Hy_l2mMWGQY5yrM2XwIsWTFgmEOHAqgp8YjT7IAUCOmqnfgI8Sg-UzwhqIl8CVTy0FpasX1PyGXuMvOasiW/hls/index.m3u8
-#EXTINF:-1,Fix Sinema Yerli
-#EXTGRP:Live: Turkey
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/BHpfFNqJ8ZKNef6ewENLk0pDxoHiBjQORME11F4yvrbfLxRtm5_Etp__6rtKbUj-ZHyrXmn3lNWSB1KeaiB4r7iUszLROo4NwjqdZUHHGITeNWJxUKmidGuMVm1tRZUUOH3hvNFVdMw2pOQ1WlisV32zI0C0eoQHt_rKd_Goj9fxwVgQGXRWQjla44QVnrI2_nx-H0Bg94MqsUah1f0dqiiZ7Vat4tttwfQ0eBd7y5Q3q1Vw_PdYSFbz5okOzlri/hls/index.m3u8
-#EXTINF:-1,Fix Sinema Bilim Kurgu
-#EXTGRP:Live: Turkey
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bAn9QaMCwX4amG24E94st0vByP3TAl9g6ieDnjt3UOeJI0sZbcvLm1qDVvn-7e9rwNxOeH4pEos--zW3JnJOoNznxzrdllFwDQwjrHpFZHM1PrBluJXM3kWG_a0LT-0sEOG4NNFHsfYhbVsXMV0-p33RPPMYnSDELCriTyqQhMOYg9ssAO6wb56h0pGsMBYn39Fw4MyUeR1VYUNzk5-sbwx1cxjmzOoEFYMXoWeOLgWD9UxcI0pYKHJuSWpPKWPW/hls/index.m3u8
-#EXTINF:-1,Fix Sinema Yesilcam
-#EXTGRP:Live: Turkey
-http://138.226.249.33:8008/sunshine/YGFqTDNnvFM-kHe9r6KdIfGG_6f0rrGA9FHSMY9bjj9juRQX1u8UbudPFReBG45fiJMIj-3cFOyHXEA_COuVfEa3DpfbMRm6P4AkoW-qmShrbSdCjtTJLugvBv3AEw6CTGBAhI2EUhD180ePIN9eNTQ8pVsq4Wj91sa1V3tEosNfqs90QnkxFUxf2iD0xgflKwq-fsHrnQwu18bTlcvadxhBdn6DTX9NEp6XRIRktdFDZizp3uSEHpiDliAijXKy/hls/index.m3u8
-#EXTINF:-1,Film Club Family
-#EXTGRP:Live: Turkey
-http://31.43.191.140:8008/sunshine/oxGTKzRsA3tJFeVgEgF8w0MfT-n71UU4QNkzidF-56AT8SI0BKk_Smyr-0QW1a9PFWNEFTlRG44pZKV_2vS_9K1kP-v_JQAOIEka_OzyglMKlijYtidC7bkpt-Juq8a26q3uyKgIKKInvYOaorGPnb1Kujp3xhoruNJLCljdxTslkpM47boDcomnsJ73yRT0AgJcxj5JjWd3ylFpmoKZBGjSMVkq51Kd_4i-WhIPkITw5iVJwkVmR68J35AHBMvQ/hls/index.m3u8
-#EXTINF:-1,CINEX
-#EXTGRP:Live: Turkey
-http://109.205.187.150:8008/sunshine/xQK_-p4-tkTI-uroNisfBnWTxypJ1UBhH2z_1PN3msx-lC2qtBPt9e2DeaJxmcXw_OInYN-JC0NDaqbEerPfGGOpkzri0GVztVswKqnYAKxA26NP0kPjJMckxT3wtSJ2kVtaumlcciQ2V9RJmlD_6JxekkAYR0dH0Csdgs5IESRvSzLflbn_gp0WKLvG2qDhqxozKrsRx_2AB4NjYYeR87aytNtnyMwQwUYttPCH4eCvwSN-KUjT-BjYpUfP_e94/hls/index.m3u8
-#EXTINF:-1,Sinema Komedi
-#EXTGRP:Live: Turkey
-http://31.43.191.154:8008/sunshine/p87Qvc-PmgPLgSzzegXRmbS3mn_u3TEvAQzqOpBvNgKC0a0N7ds07KMmnN-xrYTtGDJNy_NdncLg2U0E9Tyxb93pfFskZOrJUzQXiLqB9PpCR6smTuu10ZhBn4yQmJCu1ufDwmrIiqQ8MQ_OoIsDAiqeWEU3sr5iLQHDipq-K0ceyJe8m3gmMbLf4vPEI8uJdFR_OiHvhroXqI9-HkqI54pZaYn9prkazBofxIyFoPEc4eMm-nk1KE47pKDMaJd0/hls/index.m3u8
-#EXTINF:-1,Fix Sinema Action
-#EXTGRP:Live: Turkey
-http://185.244.37.56:8008/sunshine/097K0exM_1VuQF85RLPxbOcWW9pi-wxJcOHs9Wayf4nRAPpj23gHzN_42Jsh2KdFBWffR_L_RuVHxlV6GE2Z0VClaMQC58bzRUNnaoch3E_dXAd3e45HZHJpij5vfSKoImjHm7dFPwrjfHAYSp8F1yrZBM8QKuLJBn43zPvdQdlHDrB-R90z_CsgICfiDNgQtAIc7hFh8qmdXOPZNQA2xGJELV4NeZ0vskmpqPp6rsTlRvIn5fRSMnmmeKiro5zm/hls/index.m3u8
-#EXTINF:-1,Fix Sinema Korku
-#EXTGRP:Live: Turkey
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/nG_NOV_0ELU2v0bsT2weu7PvYSVXj8hXhjKxP1tfU-YDQMUuswj2joi3BVf8I-_a8pqwWh5eZXsOIf4S7lwlWZssf88099icSrrZ8CRCB09-sGnkW8LX_xGRsKf5VRPxcpmio0MSecJb_hVyiHyIae7JG59IP5G7bo5YkY8AV1wzMEZZ6FrqSw6wiCrKw_4-WKZaxBO2RSYbkOWaLhd_zvzOz9zCs72Z2tz1KPaisjr4pDLw_W1sQDo8wRpNF6XE/hls/index.m3u8
-#EXTINF:-1,Bein Series 3
-#EXTGRP:Live: Turkey
-http://185.244.37.56:8008/sunshine/-2Fux5-wGruAqNo7bWBdUxtglT4rktk4fRbYNtowk1hYb0fSuEs_i0eMsNDi3fR_m6Ly8T0IX3kAqUHF0_MAZ062qUeK6si53Rg7bA_Ar-SQWGVSsC4ksFaIJBizGYanj5sLqpAeJM7hYS_AeSLoKjmEnp7Q-e2_tiQ1064pR8BilwiX0REM8Vonu1X-FKVgfiNNFCTAubkEys7tjtW20BSrgCSXpU0HMa68KoIX8F6grkSzf2zeytYU7YdcT3FM/hls/index.m3u8
-#EXTINF:-1,Fix Sinema Netflix
-#EXTGRP:Live: Turkey
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/tA66JySuSnNociUpnUA4H7FQccclBbHfitdDTD3FpaMasf7xmNg8_etrGbLGi07FAthpMqFH3dVoz7RcXtHkzyPUgudxtVT-pYIrwXyiiAkx6BhdpUfk3cjqeRkgrkGnnBKTBebWyrHVpmm2UnDtG30WWpCKhrFQvfSvYOzx7WKcuF3Gvcw1UM1M_khXJEWyIRyIaxOmqHv4E_vhuDAhi1ht0na-tDvjE8X-GKWtiZk7LYpeO3zG4lZEosFjzhwt/hls/index.m3u8
-#EXTINF:-1,SL Yesilcam HD 1
-#EXTGRP:Live: Turkey
-http://109.205.187.47:8008/sunshine/-nE6WWwXoTLNLb4pqMJ-1rZXl3jQejxdEG7cswzD0KZk4Cz5Y_P71rEfDBepGkqU85D0hMDJEuYqaW0M5cODGhGFBItohTTIURf0EPUAzShppk8Y8rq5vWU-OwRwiXfwa8CQsuYwyg_ryYycD1zu5gIh1oMxyQvIGdw6u03bgg7ImYzObx-l8Dfq1DnTe4uJQhNoFfiBvYdQmimT-kzgzBumwmiikkDx04mGaDPI8SF66nXucyCCEGEgZDDhNpQi/hls/index.m3u8
-#EXTINF:-1,Sinema Aile 2
-#EXTGRP:Live: Turkey
-http://31.43.191.202:8008/sunshine/KFaJ23RM6DQDfMvpkNXi5qWIfWcFdZG2I3AN_r-lIclcXZaJ_mEd-THaBaWoXYcaDHUNUCba4jqEuxYGchELeVR1mvi3fpfV9_GcQUa3Pq5KE4wfthY7sVaPDDQ8_pHXIV6LxCH8xAhHEhEnSARunvm6wflUHl-PQvdWXoMvHtLGOkdt3h-_cVV4Tpt4vpvLPT10spUsulTvDngZ2EOkgw9Q1PLTa7oUcU_GF9-Zuk0KTnTiduvKusVV3rVQKjOw/hls/index.m3u8
-#EXTINF:-1,Global Box Yerli
-#EXTGRP:Live: Turkey
-http://31.43.191.202:8008/sunshine/i9h-Z87hw98kBBNZqimHFKZNv_UoEXpIN5ZBqooh8ypIFo4Q7RLDwPQStar_g2pE4qCqWK3tROBFP9_vT-anQJU9En46r9iFbdp_myjqorD_9UtfaOlNsIYpC_qUTXBDKfQS531a5Wi-5E_eQP2S2Elc6DkDvG8QHdKS46BqXHGWP8mMQqyJw7aC1gixyeQdmgsl48h-EbTeEV_uj7vEUmGbQVHRFwIHkQRO7-AWBOxUf1f05NSUDmnHrkbb2eAt/hls/index.m3u8
-#EXTINF:-1,SL Yesilcam 6
-#EXTGRP:Live: Turkey
-http://185.156.74.190:8008/sunshine/BbvRAwZWw5SGz__YTn5-BGWW_gDdqPQI_KAn0S5mYAQXjyL0KmstiKbdhc4aPVS7X-XbRuujJV3pen_gjylBG65Cs10NPdnqgFqCh04RW8PP6whSk3WwEZLWYIUkqDnnRgGVdBAX3kkFURbZz8aXKDhmK_hPTj4SDIQ95VOI_aAIWdHzuKXpUCrlCBvPvvw2NmCiql_QoSt-FooZoDcOl3V11_alIRHoQKy0bli30Zk7EL5t2JkGDVTskVCYyNqf/hls/index.m3u8
-#EXTINF:-1,Sinema TV
-#EXTGRP:Live: Turkey
-http://109.205.187.150:8008/sunshine/yHKntpHtRyktU787frOcdPe_BnjGhtPRpNR-U7gEGBnjnhxeWEsdZezFA9pFbHE8EPcBDzqUacnxZTPmRmUhYj0bxJb-cxhI8YXM9tIrGbR90GX5DR3OsPBbCCjuIjgtM5t8fxaACS9t6tngxy8XxnZulQBEUb5z3tN8d54uBbfEFmZ8Fm0glhYYHsB3pl3pDMbcbcy273z5RqLMZ3ZERpRBd0sS5WpviXtm1JQvNlN7lVsfNTl8IIFVa4HwMzqM/hls/index.m3u8
-#EXTINF:-1,Global Box Kemal Sunal
-#EXTGRP:Live: Turkey
-http://31.43.191.154:8008/sunshine/c7MAxuiT5dxteCjlwyzAUlDF-81DoRke7dbMYF7eg5gmT-EYsi_6aqUtd3JBkPcuAv3_TYeOzb1lEY4Z9TSV38FNUzWTF7Sb4NoAzrQmX7MQUr5jBhMjDewMxhrIdQO8uIu1IXHb473N60AG1xwZ8xzy046rWid0rhWdjvmVtJ9Zl86bWLv9UspGeHdyIPBRwwbSipqbqkbrMdJ93FYYd3e09rR324olk6PaaUbQ5BZ3QYHVeFlbsd4TTq4LXR7Y/hls/index.m3u8
-#EXTINF:-1,Bein Series Drama
-#EXTGRP:Live: Turkey
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IpMG5xrykLoVX3-X35-N8ERnHRcMgby0oq-RnfOs2A2soCv6Fbp2PfX-_juYuPbPkv9AUEM8zWD3sLsASTvOw4v5_LFMHKue0F2rhzB5o7Su3DtNTIItWTY32cbcf-LVcxedMPBXgO2pljUDD8gSv_EYfkQIsli8j2XXG_NfJPg5iyfBmJw7Uq6Qx4YCfE66vb10PRV544Zl7w71nnuVt6nd8mQ0tJjPutEkl-P6_em_Z-lPcOAIQY2IcbadDTqn/hls/index.m3u8
-
 
 #EXTINF:-1 tvg-id="NULL" tvg-name="TR: MAXSPORTS 1" tvg-logo="http://logo.unimaxapp.eu/tvlogo/maxsports.jpg" group-title="TR-SPOR",TR: MAXSPORTS 1
 http://69973.unimaster.us:80/ilkemaydin/kaltvYayin661/61351

@@ -73,10 +73,10 @@ https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:0 tvg-logo="",Vibe Tv Az
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://165.140.240.173/vibetvaz/stream.m3u8
-#EXTINF:0 tvg-logo="",Sima tv
+#EXTINF:0 tvg-logo="https://i.postimg.cc/MGCzGYM7/file-00000000d1b4820aaada3cd871c2d8a6.png",Sima tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://a8.radyotelekom.com.tr:3377/stream/play.m3u8
-#EXTINF:0 tvg-logo="",KiniXit Azerbaycan 
+#EXTINF:0 tvg-logo="https://i.postimg.cc/XJ57KPSC/file-0000000016d48210a780350e8bac1a9b.png",KiniXit Azerbaycan 
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/B6mXwfJs/1757189222142.png", TV 36

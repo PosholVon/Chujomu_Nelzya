@@ -41,6 +41,7 @@ http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/BbWhyD53/CBC-Azerbaijan-Logo.png" group-title="🇦🇿 Azərbaycan 🇦🇿",CBC 
 http://flussonic.izone.az:80/cbc/mono.m3u8
 #EXTINF:-1 tvg-logo="https://yoda.az/logos/medeniyyet.svg" ",Medeniyyet Tv
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://sunar.impresents.workers.dev/medeniyyettv
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QCbpbW00/Gunaz-tv-svg.png", GünAz TV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿

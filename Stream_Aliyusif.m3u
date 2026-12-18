@@ -40,6 +40,8 @@ http://stream.apa.tv/apastream/index.m3u8
 http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/BbWhyD53/CBC-Azerbaijan-Logo.png" group-title="🇦🇿 Azərbaycan 🇦🇿",CBC 
 http://flussonic.izone.az:80/cbc/mono.m3u8
+#EXTINF:-1 tvg-logo="https://yoda.az/logos/medeniyyet.svg" ",Medeniyyet Tv
+https://sunar.impresents.workers.dev/medeniyyettv
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QCbpbW00/Gunaz-tv-svg.png", GünAz TV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://tv.gunaz.tv/hls/live.m3u8
@@ -2101,20 +2103,8 @@ http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/621692
 http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/641596
 #EXTINF:-1 tvg-id="" tvg-name="ANNEM ANKARA  ✅✅ SON BOLUM" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6SX96J1BnzqSodftoRB39J3DlX7.jpg" group-title="ᴛʀ • DIZI SON BÖLÜMLER",ANNEM ANKARA  ✅✅ SON BOLUM
 http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/632381
-#EXTINF:-1 tvg-id="" tvg-name="VIP CINEMA  ☪ Sevda Mecburi İstikamet⚡️" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT9evl0e1LqHXH-k-8typgyAhXg33WajpHUCmRrOiym-UigmRbQzuIsJ4eMopSKJCtLvA&usqp=CAU" group-title="ᴛʀ • ☪ SİNEVİZYON ☪",VIP CINEMA  ☪ Sevda Mecburi İstikamet⚡️
-http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/660794
-#EXTINF:-1 tvg-id="" tvg-name="VIP CINEMA  ☪ C Takımı⚡️" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT9evl0e1LqHXH-k-8typgyAhXg33WajpHUCmRrOiym-UigmRbQzuIsJ4eMopSKJCtLvA&usqp=CAU" group-title="ᴛʀ • ☪ SİNEVİZYON ☪",VIP CINEMA  ☪ C Takımı⚡️
-http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/660751
-#EXTINF:-1 tvg-id="" tvg-name="VIP CINEMA  ☪ Little Siberia⚡️" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT9evl0e1LqHXH-k-8typgyAhXg33WajpHUCmRrOiym-UigmRbQzuIsJ4eMopSKJCtLvA&usqp=CAU" group-title="ᴛʀ • ☪ SİNEVİZYON ☪",VIP CINEMA  ☪ Little Siberia⚡️
-http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/660624
-#EXTINF:-1 tvg-id="" tvg-name="VIP CINEMA  ☪ Revelations 2025⚡️" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT9evl0e1LqHXH-k-8typgyAhXg33WajpHUCmRrOiym-UigmRbQzuIsJ4eMopSKJCtLvA&usqp=CAU" group-title="ᴛʀ • ☪ SİNEVİZYON ☪",VIP CINEMA  ☪ Revelations 2025⚡️
-http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/660621
 #EXTINF:-1 tvg-id="" tvg-name="SANDIK KOKUSU  ✅✅ SON BOLUM" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n66OQtFORQjRkJwMN9CAZdL99KZ.jpg" group-title="ᴛʀ • DIZI SON BÖLÜMLER",SANDIK KOKUSU  ✅✅ SON BOLUM
 http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/622095
-#EXTINF:-1 tvg-id="" tvg-name="VIP CINEMA  ☪ Moana 2⚡️" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT9evl0e1LqHXH-k-8typgyAhXg33WajpHUCmRrOiym-UigmRbQzuIsJ4eMopSKJCtLvA&usqp=CAU" group-title="ᴛʀ • ☪ SİNEVİZYON ☪",VIP CINEMA  ☪ Moana 2⚡️
-http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/659276
-#EXTINF:-1 tvg-id="" tvg-name="VIP CINEMA  ☪ Plankton⚡️" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT9evl0e1LqHXH-k-8typgyAhXg33WajpHUCmRrOiym-UigmRbQzuIsJ4eMopSKJCtLvA&usqp=CAU" group-title="ᴛʀ • ☪ SİNEVİZYON ☪",VIP CINEMA  ☪ Plankton⚡️
-http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/658376
 #EXTINF:-1 tvg-id="" tvg-name="SEN AĞLAMA İSTANBUL ✅✅ SON BOLUM" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kao4Mq8r4SoofQ8ILWdXk5BXAGf.jpg" group-title="ᴛʀ • DIZI SON BÖLÜMLER",SEN AĞLAMA İSTANBUL ✅✅ SON BOLUM
 http://solution01.com:8080/sMD5wGum/hK5B7Yb5nSyf/636634
 #EXTINF:-1 tvg-id="" tvg-name="YABANİ ✅✅ SON BOLUM" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lQ5k6i7Bv3ssV4uotxZpTdKCgC9.jpg" group-title="ᴛʀ • DIZI SON BÖLÜMLER",YABANİ ✅✅ SON BOLUM

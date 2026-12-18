@@ -676,7 +676,7 @@ https://raw.githubusercontent.com/PosholVon/VavooTurk/refs/heads/main/AtvVivace.
 https://raw.githubusercontent.com/PosholVon/VavooTurk/refs/heads/main/KTV_az.m3u8
 #EXTINF:-1 tvg-logo="http://epg.one/img2/2552.png", ARB Güneş
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-http://erlyvideo.izone.az:80/arbgunesh/mono.m3u8
+http://flussonic.izone.az:80/arbgunesh/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7wMWI2w.png",Fanatik Kids Pepee
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿

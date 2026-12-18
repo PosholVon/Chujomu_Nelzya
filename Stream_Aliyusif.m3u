@@ -819,7 +819,7 @@ https://sunar.impresents.workers.dev/myztv
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Nf5t5wYV/GIF-20260409-031823-067.gif", AzTv
 #EXTGRP:🇦🇿 ERLVIDEO.IZONE.AZ 🇦🇿
 http://erlyvideo.izone.az:80/aztv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Nf5t5wYV/GIF-20260409-031823-067.gif", AzTv
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Nf5t5wYV/GIF-20260409-031823-067.gif", AzTv HD
 #EXTGRP:🇦🇿 ERLVIDEO.IZONE.AZ 🇦🇿
 http://erlyvideo.izone.az:80/AzTVHD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3wvx7Q5T/ITV-Azerbaijan-Logo.png", İctimai TV

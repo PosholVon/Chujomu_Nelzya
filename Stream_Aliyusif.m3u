@@ -73,6 +73,12 @@ https://stream.ftv.az/live/ftv.m3u8
 #EXTINF:-1 tvg-logo="http://epg.one/img2/9131.png", Show plus tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d0kzC9Lf/file-0000000054b48210bebdc83f674a751b.png", Hacıqabul tv
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+http://217.117.29.109/haciqabultv/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MGQFHKLq/file-000000009c24820ab4509b5b8edc12a3.png", FilmBox 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://livetvplus.online/FilmBox/watch.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/rF7fPTjn/file-000000001aa882108140454eaf7b54f4.png",Vibe Tv Az
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://165.140.240.173/live/kanal.m3u8

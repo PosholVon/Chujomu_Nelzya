@@ -105,7 +105,7 @@ https://ip100.radyotelekomtv.com:3274/hybrid/play.m3u8
 http://80.69.59.104:8090/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/gdndccts.png", Diginet Cinema tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-https://217.117.29.109/diginet/hls/diginet-cinema-tv/index.m3u8
+http://217.117.29.109/diginet/diginet-cinema-tv/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ydy7DCw5/1762835780517.png", HTV sinema
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://pastebin.com/raw/m3UBDTLW
@@ -176,10 +176,16 @@ http://45.88.139.140/d/live/out.m3u8
 https://cdn4.yayin.com.tr/ysmtv/video.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/ytrbsc7r.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR 1
 https://supermedya.grubu.workers.dev/super_star1/playlist.m3u8
+#EXTINF:-1 tvg-id="3"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR2.png"group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR2
+https://supermedya.grubu.workers.dev/super_star2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/444was1x.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR 3
 https://supermedya.grubu.workers.dev/super_star3/playlist.m3u8
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR4.png"group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR4
+https://supermedya.grubu.workers.dev/super_star4/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/444was1x.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR5
 https://supermedya.grubu.workers.dev/super_star5/playlist.m3u8
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/TBRT.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TÜRKÜYE BAYRAK RADYO TV PİREMİUM
+https://supermedya.grubu.workers.dev/tbrt/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/nhkwmrjm.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TUVANA TV
 https://ip100.radyotelekomtv.com:3730/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/2w6aafje.png",TELE 19
@@ -194,6 +200,11 @@ https://surmelitv.com/paylasim/canli.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KLhBkdx.png", cine 1
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
+#EXTINF:-1 tvg-logo="https://" group-title="🇦🇿 Azərbaycan 🇦🇿",Esma_tv 
+http://217.117.29.109/esma-tv/stream.m3u8
+#EXTINF:-1 tvg-id="3"tvg-logo="https://"group-title="🇦🇿 Azərbaycan 🇦🇿",DENGE ZELAL TV 
+https://dengetv.ozelip.com:3143/live/dengelive.m3u8
+
 #EXTINF:0 tvg-id="3"tvg-logo="https://i.postimg.cc/HsY46nFr/In-Shot-20251214-120450045.png",ŞABAN TV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://tv191.radyotelekom.com.tr:3996/stream/play.m3u8
@@ -4009,6 +4020,38 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ZEEDV4QP6HVZU3YXP49H3ECB
 http://139.162.182.79/live/test/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qBL9Jn2T/Turkmenistan-Sport.webp" group-title="SPOR KANALLARI",TÜRKMENİSTAN SPORT
 https://alpha.tv.online.tm/hls/ch004.m3u8
+
+#EXTINF:-1,Bein Sport 1
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//beyins1/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Bein Sport 2
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//b2/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Bein Sport 3
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//b3/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Bein Sport 4
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//b4/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Bein Sport 5
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//b5/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Bein Sport Max 1
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//bm1/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Bein Sport Max 2
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//bm2/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Sport 1
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Sport 2
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//ss2/tracks-v1a1/mono.m3u8
+#EXTINF:-1,TRT Sport
+#EXTGRP:Sport Turk
+https://ds.sms23tsg2e06105.help//trtspor/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/-rlQxcgY.png" group-title="AVRUPA KANALLARI",ATV AVRUPA
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/LVFGLXHUW45A8PBECGUURD6K/6888/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L53YGPmM/logo-v5.png" group-title="AVRUPA KANALLARI",EURO D

@@ -174,15 +174,15 @@ http://45.88.139.156/d/live/out.m3u8
 http://45.88.139.140/d/live/out.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/3icgicbl.png" group-title="🇦🇿 Azərbaycan 🇦🇿",YSM1
 https://cdn4.yayin.com.tr/ysmtv/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/ytrbsc7r.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR 1
+#EXTINF:-1 tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR1.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR 1
 https://supermedya.grubu.workers.dev/super_star1/playlist.m3u8
 #EXTINF:-1 tvg-id="3"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR2.png"group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR2
 https://supermedya.grubu.workers.dev/super_star2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/444was1x.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR 3
+#EXTINF:-1 tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR3.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR 3
 https://supermedya.grubu.workers.dev/super_star3/playlist.m3u8
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR4.png"group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR4
 https://supermedya.grubu.workers.dev/super_star4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/444was1x.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR5
+#EXTINF:-1 tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR5.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR5
 https://supermedya.grubu.workers.dev/super_star5/playlist.m3u8
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/TBRT.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TÜRKÜYE BAYRAK RADYO TV PİREMİUM
 https://supermedya.grubu.workers.dev/tbrt/playlist.m3u8

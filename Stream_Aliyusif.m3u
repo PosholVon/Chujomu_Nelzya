@@ -73,6 +73,9 @@ https://stream.ftv.az/live/ftv.m3u8
 #EXTINF:-1 tvg-logo="http://epg.one/img2/9131.png", Show plus tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/cRxhxdA.png", ŞİRVAN TV
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://pastebin.com/raw/C13XaXTB
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d0kzC9Lf/file-0000000054b48210bebdc83f674a751b.png", Hacıqabul tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://217.117.29.109/haciqabultv/stream.m3u8
@@ -97,23 +100,18 @@ https://zemmedya.online/tv36/hls/yayin/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xgsAXgV.png", S TV sinema
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://ip100.radyotelekomtv.com:3274/hybrid/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/gdndccts.png", Diginet Cinema tv
-#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-https://217.117.29.109/diginet/hls/diginet-cinema-tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/aoeisv5l.png",Azbrain Cinema
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://80.69.59.104:8090/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/eKqeMvf.png", Retro TV az
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/gdndccts.png", Diginet Cinema tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-http://s2.00x00.es/11452/index.m3u8?token=4913C457E8DE
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cRxhxdA.png", ŞİRVAN TV
-#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-https://pastebin.com/raw/C13XaXTB
+https://217.117.29.109/diginet/hls/diginet-cinema-tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ydy7DCw5/1762835780517.png", HTV sinema
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://pastebin.com/raw/m3UBDTLW
-#EXTINF:-1 tvg-id="db997967-6f59-443a-b497-e5a659b0efb4" tvg-name="AZ:Kinozal" tvg-logo="https://a3mw.aile.tv/storage/ded6a62303bc14d1e9ff9af62f77d355" group-title="🇦🇿 Azərbaycan 🇦🇿",🇦🇿Ailə Tv🇦🇿Kinozal
-
+#EXTINF:-1 tvg-id="db997967-6f59-443a-b497-e5a659b0efb4" tvg-name="AZ:Kinozal" tvg-logo="https://a3mw.aile.tv/storage/ded6a62303bc14d1e9ff9af62f77d355",🇦🇿Ailə Tv🇦🇿Kinozal
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+http://46.229.251.61:80/143361760/584890241/65147
 #EXTINF:-1 tvg-logo="http://epg.one/img2/9128.png", ATV Cinema AZ
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://raw.githubusercontent.com/PosholVon/VavooTurk/refs/heads/main/AtvCinema.m3u8

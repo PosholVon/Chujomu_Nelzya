@@ -103,6 +103,8 @@ https://ip100.radyotelekomtv.com:3274/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/aoeisv5l.png",Azbrain Cinema
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://80.69.59.104:8090/index.m3u8
+#EXTINF:0 tvg-logo="https://i.postimg.cc/WbDzWXbq/In-Shot-20260806-202852487.png" group-title="🇦🇿 Azərbaycan 🇦🇿",RIHAT TV 
+https://zemmedya.com/free/hls/zem/RihatTv.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/gdndccts.png", Diginet Cinema tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://217.117.29.109/diginet/diginet-cinema-tv/stream.m3u8
@@ -157,7 +159,7 @@ https://catcast.ismailturret.workers.dev/sirius_az_film.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/pCE1b.png", Fix tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://yayin.venomlink.com/live/mystream/main_stream.m3u8
-#EXTINF:0 tvg-logo="https://i.postimg.cc/WbDzWXbq/In-Shot-20260806-202852487.png" group-title="🇦🇿 Azərbaycan 🇦🇿",RIHAT TV 
+
 https://cdn4.yayin.com.tr/rihattv/tracks-v1a1/mono.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/Wztwp8Mn/In-Shot-20260807-111425434.png" group-title="🇦🇿 Azərbaycan 🇦🇿",Mr Bean 
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
@@ -559,7 +561,9 @@ http://catcast.ismailturret.workers.dev/musicmax.m3u8
 #EXTINF:0,dans tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://catcast.ismailturret.workers.dev/m-724.m3u8
-#EXTINF:-1 tvg-logo="https://img.catcast.tv/uploads/10092025/banners/48076-68c1c541356ea.png",EKRAN85
+
+
+#EXTINF:-1 tvg-logo="https://img.catcast.tv/uploads/28052026/banners/48076-6a17b3d5037e9.png",Rihat tv Music
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://catcast.ismailturret.workers.dev/rihattv.m3u8
 #EXTINF:-1,tvg-logo="https://img.catcast.tv/uploads/14012026/banners/50294-696794fda8784.png",STV AZ

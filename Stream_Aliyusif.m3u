@@ -51,7 +51,7 @@ https://tv.gunaz.tv/hls/live.m3u8
 https://lb-cdn.sepehrtv.ir/securelive3/saharazarsd/576p.m3u8
 #EXTINF:-1 tvg-logo="https://ntv.az/assets/images/logo.png?v=2", Naxçıvan TV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
-https://node1-az-baku-delta.streamy.group/stream/dug8ed7hnddegvfwi2837ub88cwpeqhphfwn5tamk3a8xkw9r6yuqi3dk8tefq6rx4fdqpxb6585cbfpd7pgwwrn57fy65q5ymxk47tkznezrjdwhzfvh62pfvwe972hcz6rpfkrayf37fh3jimqkkfd2wbft7darmetvpapun82stkj67irwny655cezjms46======.m3u8
+http://ru3.hls.gd/ch1692/mono.m3u8?token=gasanov.v2_oNzno75QFNchUaFfmVatwQOnmYb0Xv6UQ95LVHTb5bnMHZ6VuD81IMW67oKZH81GYojErdKH92uv
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SxR28nX0/Qafqaz-TV-2017-h-h.png", Qafqaz TV Az
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://asmr4k.pro:8080/0421020409/05848383993/1010846
@@ -120,11 +120,11 @@ http://217.117.29.109/htvazerbaycan/stream.m3u8
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://raw.githubusercontent.com/PosholVon/VavooTurk/refs/heads/main/AtvCinema.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ATV CINEMA" tvg-logo="http://static.kontakt.streamy.group/images/cache/v2/channel_icon/CIAR/2176-atv-cinema-hd.png" group-title="🇦🇿 Azərbaycan 🇦🇿",ATV CINEMA
-https://node1-az-baku-delta.streamy.group/stream/rmn7s4kqpw4ey8dwiumap7jd783jasvqfias7zi3trg8iwy8tchbdafkkk9dc9hych8pn9rt7ssya82n6exzmqfzqrfdczcqbvc3psa8w89wwwqrg5a96uzfxbnes58bb83e9gqrupmvb9fkcdncbudwm7sqxfuz9ivvknq4eiv66788vktgqpkc5vafkvdb.m3u8
+http://ru3.hls.gd/ch1696/mono.m3u8?token=gasanov.v2_BZv-yZZDJX6xtp_zy44R0dM7ZNQkX2FJhBBdw3BGG3EiZX2XJ_4ZpeFZrYo2JbMG1-eSgIoHTSH6
 #EXTINF:0 tvg-logo="https://i.postimg.cc/0QrvfpL0/In-Shot-20250516-082658023.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TV1
 https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/0QrvfpL0/In-Shot-20250516-082658023.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TV1
-https://node1-az-baku-delta.streamy.group/stream/6zg8f3kth4rbk54umb2xnqtaybwswt56wy6787et6cs8yd2t4jqqjiqavw9rth5tedyr2q6ibezzsdrwebvjfgxd6r8b7k9e4xgzarddxv9xgmtfngd9rtk455xwhbhv73td6vbj5v5irmcpia28b7r7kfwefd4twmyb7669yezir7gia726v6um4z2ra2w7.m3u8
+http://bel.seeetv.cc/play/51929/BAN23162D3D28BC/video.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FHF0YpJb/file-000000006df481f496a5477b2542bc47.png",RMB HD
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://185.118.50.218/tmbaz/video.m3u8
@@ -215,6 +215,9 @@ https://dengetv.ozelip.com:3143/live/dengelive.m3u8
 #EXTINF:0 tvg-id="3"tvg-logo="https://i.postimg.cc/HsY46nFr/In-Shot-20251214-120450045.png",ŞABAN TV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://tv191.radyotelekom.com.tr:3996/stream/play.m3u8
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/4b5huwxzCeL.png",Akasya Duragi
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+http://217.117.29.109/akasya-duragi/stream.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/br7hSHP2/In-Shot-20260531-073742477.png" group-title="🇦🇿 Azərbaycan 🇦🇿",FLUX TV
 http://217.117.29.109/fluxtv/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BvbYKDVk/images-(6).jpg" group-title="🇦🇿 Azərbaycan 🇦🇿",AKASYA DURAĞI TV

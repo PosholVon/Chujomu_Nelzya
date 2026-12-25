@@ -16595,6 +16595,791 @@ https://cdn.rostelekom-cdn.sbs/live/QzcDFXHhtPebhHXK.m3u8
 #EXTINF:-1 tvg-id="kadr-mir" tvg-name="КАДР Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мир
 https://cdn.rostelekom-cdn.sbs/live/PozL8HU5hRm1BjRO.m3u8
 
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="bcu-premiere" ,BCU PREMIERE
+http://cdn.iptvcinema.ru/bcu_premiere_1/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,BCU PREMİERE ULTRA
+http://cdn.iptvcinema.ru/bcu_premiere_ultra/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="bcu-kids-plus" ,BCU KİDS+
+http://cdn.iptvcinema.ru/bcu_kidsplus/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="bcu-little" ,BCU LİTTLE
+http://cdn.iptvcinema.ru/bcu_little/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="bcu-multserial" ,BCU Мультсериал
+http://cdn.iptvcinema.ru/bcu_multserial/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-voronin" ,MM Воронины HD
+http://cdn.iptvcinema.ru/minimax_voronini/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-zatmenie" ,MM Затмение HD
+http://cdn.iptvcinema.ru/minimax_zatmenie/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-otkrytiya" ,MM Открытия HD
+http://cdn.iptvcinema.ru/minimax_otkrutie_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Эксперимент HD
+http://cdn.iptvcinema.ru/minimax_experiment_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-western" ,MM Вестерн HD
+http://cdn.iptvcinema.ru/minimax_western/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-makromir" ,MM Макромир HD
+http://cdn.iptvcinema.ru/minimax_makromir_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-boevik" ,MM Боевик HD
+http://cdn.iptvcinema.ru/minimax_boevik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-newfilm1" ,MM NewFilm 1 HD
+http://cdn.iptvcinema.ru/minimax_newfilm1/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-newfilm2" ,MM NewFilm 2 HD
+http://cdn.iptvcinema.ru/minimax_newfilm2/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-newfilm3" ,MM Newfilm 3 HD
+http://cdn.iptvcinema.ru/minimax_newfilm3/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-megamir" ,MM Мегамир HD
+http://cdn.iptvcinema.ru/minimax_megamir_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-ufo" ,MM UFO HD
+http://cdn.iptvcinema.ru/minimax_ufo_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM 1941-1945 USSR HD
+http://cdn.iptvcinema.ru/minimax_ussr_1941_1945_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM КОМЕДИЯ USSR HD
+http://cdn.iptvcinema.ru/minimax_ussr_comediya_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Драма СССР
+http://cdn.iptvcinema.ru/minimax_ussr_dramma_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-boevikclassic" ,MM Боевик Classic HD
+http://cdn.iptvcinema.ru/minimax_boevik_classic_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-agatakristi" ,MM Агата Кристи HD
+http://cdn.iptvcinema.ru/minimax_agata_kristi_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-graindhaus" ,MM Грайндхаус HD
+http://cdn.iptvcinema.ru/minimax_gerindhauz_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-katastrofa" ,MM Катастрофа HD
+http://cdn.iptvcinema.ru/minimax_catastrophe/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-stivenking" ,MM Стивен Кинг HD
+http://cdn.iptvcinema.ru/minimax_stiven_king_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Классическая комедия HD
+http://cdn.iptvcinema.ru/minimax_comedyclassic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-semejny2" ,MM Семейный 2 HD
+http://cdn.iptvcinema.ru/minimax_semeiniy_2_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-komedia" ,MM Комедия HD
+http://cdn.iptvcinema.ru/minimax_comedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-kriminal" ,MM Криминал HD
+http://cdn.iptvcinema.ru/minimax_criminal/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Крутые 90е HD
+http://cdn.iptvcinema.ru/minimax_krutye_90e_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-kungfu" ,MM Кунг-фу HD
+http://cdn.iptvcinema.ru/minimax_kung_fu_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-mifologia" ,MM Мифология HD
+http://cdn.iptvcinema.ru/minimax_mifologija_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-nuar" ,MM Нуар HD
+http://cdn.iptvcinema.ru/minimax_nuar_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-sitkom20" ,MM Ситком 2.0 HD
+http://cdn.iptvcinema.ru/minimax_sitkom_2_0_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-pogruzhenie" ,MM Погружение HD
+http://cdn.iptvcinema.ru/minimax_pogrujenie_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-prikluchenia" ,MM Приключения HD
+http://cdn.iptvcinema.ru/minimax_priklucheniya/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-policejskisrubl" ,MM Полицейский с рублёвки HD
+http://cdn.iptvcinema.ru/minimax_police_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-roskino" ,MM Роскино HD
+http://cdn.iptvcinema.ru/minimax_roskino_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-svaty" ,MM Сваты HD
+http://cdn.iptvcinema.ru/minimax_svati/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-sitkom" ,MM Ситком HD
+http://cdn.iptvcinema.ru/minimax_sitcom/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-fantastika" ,MM Фантастика HD
+http://cdn.iptvcinema.ru/minimax_fantastic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-sport" ,MM Спорт HD
+http://cdn.iptvcinema.ru/minimax_sport_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-kiberpank" ,MM Киберпанк HD
+http://cdn.iptvcinema.ru/minimax_kiberpunk_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-cinematograf" ,MM Синематограф HD
+http://cdn.iptvcinema.ru/minimax_sinematograph_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-flip" ,MM Flip UHD
+http://cdn.iptvcinema.ru/minimax_flip_uhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Мировой Хит HD
+http://cdn.iptvcinema.ru/minimax_world_hits_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-uzhastik" ,MM Ужастик HD
+http://cdn.iptvcinema.ru/minimax_uzhastik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Приключения СССР HD
+http://cdn.iptvcinema.ru/minimax_ussr_prikluchenija_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-uzhasy" ,MM Ужасы HD
+http://cdn.iptvcinema.ru/minimax_uzhasi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="minimax-kinofestival" ,MM Кинофестиваль HD
+http://cdn.iptvcinema.ru/minimax_kinifestival_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Детектив СССР HD
+http://cdn.iptvcinema.ru/minimax_ussr_detektiv_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-oldschool" ,MM OldSchool HD
+http://cdn.iptvcinema.ru/minimax_oldschool_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Классические ужасы HD
+http://cdn.iptvcinema.ru/minimax_uzhasy_classic_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Семейный HD
+http://cdn.iptvcinema.ru/minimax_semeiniy_1_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-supergeroi" ,MM Супергерои HD
+http://cdn.iptvcinema.ru/minimax_supergeroi_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="mm-honey" ,MM Honey HD
+http://cdn.iptvcinema.ru/minimax_honey_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM СКАЗКИ СССР
+http://cdn.iptvcinema.ru/minimax_ussr_skazki_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MM Мультфильм СССР HD
+http://cdn.iptvcinema.ru/minimax_ussr_mult_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MS Magic
+http://cdn.iptvcinema.ru/ms_magic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MS Prisons
+http://cdn.iptvcinema.ru/ms_prisons/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MS Crime
+http://cdn.iptvcinema.ru/ms_crime/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MS Animated
+http://cdn.iptvcinema.ru/ms_animated/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MS Toons
+http://cdn.iptvcinema.ru/ms_toons/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,MS Young Blood
+http://cdn.iptvcinema.ru/ms_youngblood/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-miniseries" ,Cineman Miniseries
+http://cdn.iptvcinema.ru/lb0/cineman_miniseries/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-skorpom" ,Cineman Скорая помощь
+http://cdn.iptvcinema.ru/lb0/cineman_skoraya_pomosh/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-pes" ,Cineman Пёс
+http://cdn.iptvcinema.ru/lb0/cineman_pes_lihach/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-musw" ,Cineman Ментовские войны
+http://cdn.iptvcinema.ru/lb0/cineman_mentovskie_vojny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-svaty" ,Cineman Сваты
+http://cdn.iptvcinema.ru/lb0/cineman_svaty/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-vhs" ,Cineman VHS
+http://cdn.iptvcinema.ru/lb0/cineman_vhs/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-comedy" ,Cineman Комедия
+http://cdn.iptvcinema.ru/lb0/cineman_comedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-uzhasy" ,Cineman Ужасы
+http://cdn.iptvcinema.ru/lb0/cineman_uzhasy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-marvel" ,Cineman Marvel
+http://cdn.iptvcinema.ru/lb0/cineman_marvel/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-katastrofy" ,Cineman Катастрофы
+http://cdn.iptvcinema.ru/lb0/cineman_katastrofy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-thriller" ,Cineman Thriller
+http://cdn.iptvcinema.ru/lb0/cineman_thriller/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-lesnik" ,Cineman Лесник
+http://cdn.iptvcinema.ru/lb0/cineman_lesnik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-rukino" ,Cineman РуКино
+http://cdn.iptvcinema.ru/lb0/cineman_rukino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-top" ,Cineman Top
+http://cdn.iptvcinema.ru/lb0/cineman_top/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-premium" ,CineMan Premium
+http://cdn.iptvcinema.ru/lb0/cineman_premium/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman" ,Cineman
+http://cdn.iptvcinema.ru/lb0/cineman/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="cineman-simps" ,Cineman Симпсоны
+http://cdn.iptvcinema.ru/lb0/cineman_simpsons/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Cineman cartoon big
+http://cdn.iptvcinema.ru/lb0/cineman_cartoons_big/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Cineman cartoon shot
+http://cdn.iptvcinema.ru/lb0/cineman_cartoons_short/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Cineman Cartoons 90
+http://cdn.iptvcinema.ru/lb0/cineman_cartoons_90/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-bbc" ,Liberty ВВС
+http://cdn.iptvcinema.ru/liberty_bbc_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-semejny" ,Liberty Семейный
+http://cdn.iptvcinema.ru/liberty_semejny_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-dc" ,Liberty Dc
+http://cdn.iptvcinema.ru/liberty_dc_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty Короткометражка
+http://cdn.iptvcinema.ru/liberty_korotkometrazhki_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-melodramy" ,Liberty Мелодрамы
+http://cdn.iptvcinema.ru/liberty_melodramy_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-boeviki" ,Liberty Боевики
+http://cdn.iptvcinema.ru/liberty_boeviki_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-avanpost" ,Liberty Аванпост
+http://cdn.iptvcinema.ru/liberty_avanpost_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-svaty" ,Liberty Сваты
+http://cdn.iptvcinema.ru/liberty_svaty_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-komedii" ,Liberty Комедии
+http://cdn.iptvcinema.ru/liberty_komedii_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-serialy" ,Liberty Сериалы
+http://cdn.iptvcinema.ru/liberty_serialy_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-zanaves" ,Liberty Занавес
+http://cdn.iptvcinema.ru/liberty_zanaves_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-show" ,Liberty Шоу
+http://cdn.iptvcinema.ru/liberty_show_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-plan360" ,Liberty Планета360
+http://cdn.iptvcinema.ru/liberty_planeta360_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-marvel" ,Liberty Marvel
+http://cdn.iptvcinema.ru/liberty_marvel_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-kriminal" ,Liberty Криминал
+http://cdn.iptvcinema.ru/liberty_kriminal_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-dreamworks" ,Liberty Dreamworks
+http://cdn.iptvcinema.ru/liberty_dream_works_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty Фантастика
+http://cdn.iptvcinema.ru/liberty_fantastika_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty Нетфликс
+http://cdn.iptvcinema.ru/liberty_netflix_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty 20 век
+http://cdn.iptvcinema.ru/liberty_xx_vek_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-legenda" ,Liberty Легенда
+http://cdn.iptvcinema.ru/liberty_legenda_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-soyuz" ,Liberty Союз
+http://cdn.iptvcinema.ru/liberty_soyuz_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-nauka" ,Liberty Наука
+http://cdn.iptvcinema.ru/liberty_nauka_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-turkfilm" ,Liberty ТуркФильм
+http://cdn.iptvcinema.ru/liberty_turk_film_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-avtogir" ,Liberty Автогир
+http://cdn.iptvcinema.ru/liberty_avto_gir_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty Rusfilm
+http://cdn.iptvcinema.ru/liberty_rusfilm_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-india" ,Liberty Индия
+http://cdn.iptvcinema.ru/liberty_india_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-simpsons" ,Liberty Симпсоны
+http://cdn.iptvcinema.ru/liberty_simpsons_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Llberty Мульт
+http://cdn.iptvcinema.ru/liberty_mult_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-kub" ,Liberty Куб
+http://cdn.iptvcinema.ru/liberty_kub_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-plankton" ,Liberty Планктон
+http://cdn.iptvcinema.ru/liberty_plankton_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty Южный парк
+http://cdn.iptvcinema.ru/liberty_yuzhny_park_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty Anime
+http://cdn.iptvcinema.ru/liberty_anime_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty Маша и Медведь
+http://cdn.iptvcinema.ru/liberty_mim_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Liberty Baby
+http://cdn.iptvcinema.ru/liberty_bebimult_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-disney" ,Liberty Disney
+http://cdn.iptvcinema.ru/liberty_disney_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="liberty-pixar" ,Liberty Pixar
+http://cdn.iptvcinema.ru/liberty_piksar_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Счастливы вместе
+http://cdn.iptvcinema.ru/ditv_schastlivi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Игра престолов
+http://cdn.iptvcinema.ru/ditv_gameofthrones/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Классика Индийского кино
+http://cdn.iptvcinema.ru/ditv_classicindia/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Патриот
+http://cdn.iptvcinema.ru/ditv_patriot/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Пятницкий
+http://cdn.iptvcinema.ru/ditv_pyatnicki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Зачарованные
+http://cdn.iptvcinema.ru/ditv_zacharovannie/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Воронины
+http://cdn.iptvcinema.ru/ditv_voronini/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV VHS
+http://cdn.iptvcinema.ru/ditv_vhs/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Комедии 90
+http://cdn.iptvcinema.ru/ditv_comedy90/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Комедии СССР
+http://cdn.iptvcinema.ru/ditv_comedyussr/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Маски шоу
+http://cdn.iptvcinema.ru/ditv_maskishow/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Кулинария
+http://cdn.iptvcinema.ru/ditv_kulinaria/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Удивительные странствия Геракла
+http://cdn.iptvcinema.ru/ditv_udivitelnie/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Детективы
+http://cdn.iptvcinema.ru/ditv_detective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Комедии
+http://cdn.iptvcinema.ru/ditv_comedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Фантастика
+http://cdn.iptvcinema.ru/ditv_fantastica/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Альянс вольных переводчиков
+http://cdn.iptvcinema.ru/ditv_alyans/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Джеки Чан
+http://cdn.iptvcinema.ru/ditv_jekychan/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Папины дочки
+http://cdn.iptvcinema.ru/ditv_papinidochki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Осторожно модерн
+http://cdn.iptvcinema.ru/ditv_ostorozhnomodern/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Индиана Джонс
+http://cdn.iptvcinema.ru/ditv_indianajones/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Детективные сериалы
+http://cdn.iptvcinema.ru/ditv_detectiveserial/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Dıtv НТВ СЕРИАЛЫ
+http://cdn.iptvcinema.ru/ditv_ntvseriali/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Очень странные дела
+http://cdn.iptvcinema.ru/ditv_ochenstranniesila/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Стивен Кинг
+http://cdn.iptvcinema.ru/ditv_stevenking/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Ивановы-Ивановы
+http://cdn.iptvcinema.ru/ditv_ivanovi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Гости из прошлого
+http://cdn.iptvcinema.ru/ditv_gostiizproshlovo/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Домашний арест
+http://cdn.iptvcinema.ru/ditv_domashniarest/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Невский
+http://cdn.iptvcinema.ru/ditv_nevskiy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Киножурнал фитиль
+http://cdn.iptvcinema.ru/ditv_kinozhurnal/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Бим
+http://cdn.iptvcinema.ru/ditv_bim/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Ходячие мертвецы
+http://cdn.iptvcinema.ru/ditv_mertveci/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Первый отдел
+http://cdn.iptvcinema.ru/ditv_perviyotdel/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Братаны
+http://cdn.iptvcinema.ru/ditv_bratani/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Жуки
+http://cdn.iptvcinema.ru/ditv_serialzhuki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Учитель в законе
+http://cdn.iptvcinema.ru/ditv_uchitel/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Шварцнегер
+http://cdn.iptvcinema.ru/ditv_arnold/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Зло
+http://cdn.iptvcinema.ru/ditv_zlo/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Юмористические телешоу
+http://cdn.iptvcinema.ru/ditv_humor/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Новогодний кинозал
+http://cdn.iptvcinema.ru/ditv_novogodni/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DiTV Каламбур
+http://cdn.iptvcinema.ru/ditv_kalambur/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Крик
+http://cdn.iptvcinema.ru/ditv_krik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Ужасы
+http://cdn.iptvcinema.ru/ditv_uzhas/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Меч
+http://cdn.iptvcinema.ru/ditv_mech/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Боевики
+http://cdn.iptvcinema.ru/ditv_boeviki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Пёс
+http://cdn.iptvcinema.ru/ditv_pes/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Куба
+http://cdn.iptvcinema.ru/ditv_kuba/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV комедийные сериалы
+http://cdn.iptvcinema.ru/ditv_comedyserial/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Фильмы
+http://cdn.iptvcinema.ru/ditv_film/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Глухарь
+http://cdn.iptvcinema.ru/ditv_glukhar/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Лихач
+http://cdn.iptvcinema.ru/ditv_likhach/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Про Вампиров
+http://cdn.iptvcinema.ru/ditv_provampirov/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Про акул
+http://cdn.iptvcinema.ru/ditv_proakul/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Карпов
+http://cdn.iptvcinema.ru/ditv_karpov/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Гарри Поттер
+http://cdn.iptvcinema.ru/ditv_harrypotter/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Ужасы 80
+http://cdn.iptvcinema.ru/ditv_filmiuzhasov80/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Американский комедии 80-90
+http://cdn.iptvcinema.ru/ditv_americancomedy8090/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Союзмультфильм
+http://cdn.iptvcinema.ru/ditv_soyuzmultfilm/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Дисней
+http://cdn.iptvcinema.ru/ditv_waltdisney/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Мультсборник
+http://cdn.iptvcinema.ru/ditv_sbornikmultfilmov/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Мультмалыш
+http://cdn.iptvcinema.ru/ditv_multfilmimalishey/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,DITV Детский канал
+http://cdn.iptvcinema.ru/ditv_detskiykino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-scream-fhd" ,Sky High Scream
+http://cdn.iptvcinema.ru/lb0/skyhigh_scream_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-fear-vhs-fhd" ,Sky High Fear VHS
+http://cdn.iptvcinema.ru/lb0/skyhigh_fear_vhs/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-redroom-fhd" ,Sky High Redroom
+http://cdn.iptvcinema.ru/lb0/skyhigh_redroom_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-undead-fhd" ,Sky High Undead
+http://cdn.iptvcinema.ru/lb0/skyhigh_undead_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Dust
+http://cdn.iptvcinema.ru/lb0/skyhigh_dust_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Break
+http://cdn.iptvcinema.ru/lb0/skyhigh_brick_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-strike-vhs-fhd" ,Sky High Strike VHS
+http://cdn.iptvcinema.ru/lb0/skyhigh_strike_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-firezone-fhd" ,Sky High FireZone
+http://cdn.iptvcinema.ru/lb0/skyhigh_firezone_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-gunrush-fhd" ,Sky High GunRush
+http://cdn.iptvcinema.ru/lb0/skyhigh_gunrush_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Quant
+http://cdn.iptvcinema.ru/lb0/skyhigh_quant_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-drama-4k-hdr" ,Sky High Drama 4k
+http://cdn.iptvcinema.ru/lb0/skyhigh_drama_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Tanos
+http://cdn.iptvcinema.ru/lb0/skyhigh_tanos_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Bat
+http://cdn.iptvcinema.ru/lb0/skyhigh_bat_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Nature hdr
+http://cdn.iptvcinema.ru/lb0/skyhigh_nature_hdr_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Neon
+http://cdn.iptvcinema.ru/lb0/skyhigh_neon_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-future-fhd" ,Sky High Future
+http://cdn.iptvcinema.ru/lb0/skyhigh_future_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Civil
+http://cdn.iptvcinema.ru/lb0/skyhigh_civil_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="skyhigh-doc" ,Sky High Doc
+http://cdn.iptvcinema.ru/lb0/skyhigh_doc_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="skyhigh-brain" ,Sky High Brain
+http://cdn.iptvcinema.ru/lb0/skyhigh_brain_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-nature-fhd" ,Sky High Nature
+http://cdn.iptvcinema.ru/lb0/skyhigh_nature_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-archive-fhd" ,Sky High Archive
+http://cdn.iptvcinema.ru/lb0/skyhigh_archive_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Trace
+http://cdn.iptvcinema.ru/lb0/skyhigh_trace_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Beyonds
+http://cdn.iptvcinema.ru/lb0/skyhigh_beyonds_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Nord
+http://cdn.iptvcinema.ru/lb0/skyhigh_nord_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Votum
+http://cdn.iptvcinema.ru/lb0/skyhigh_votum_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Case
+http://cdn.iptvcinema.ru/lb0/skyhigh_case_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-mono-fhd" ,Sky High Mono
+http://cdn.iptvcinema.ru/lb0/skyhigh_mono_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Zippy
+http://cdn.iptvcinema.ru/lb0/skyhigh_zippy_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Heart
+http://cdn.iptvcinema.ru/lb0/skyhigh_heart_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-joke-fhd" ,Sky High Joke
+http://cdn.iptvcinema.ru/lb0/skyhigh_joke_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Medy
+http://cdn.iptvcinema.ru/lb0/skyhigh_medy_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-romix-fhd" ,Sky High Romix
+http://cdn.iptvcinema.ru/lb0/skyhigh_romix_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-horror-4k-hdr" ,Sky High Horror 4k
+http://cdn.iptvcinema.ru/lb0/skyhigh_horror_4k_hdr/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-space-4k-hdr" ,Sky High space 4k
+http://cdn.iptvcinema.ru/lb0/skyhigh_space_4k_hdr/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-woonder-fhd" ,Sky High Woonder
+http://cdn.iptvcinema.ru/lb0/skyhigh_woonder_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-dragon-fhd" ,Sky High Dragon
+http://cdn.iptvcinema.ru/lb0/skyhigh_dragon_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Wizz
+http://cdn.iptvcinema.ru/lb0/skyhigh_wizz_vhs_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Ring
+http://cdn.iptvcinema.ru/lb0/skyhigh_ring_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Red
+http://cdn.iptvcinema.ru/lb0/skyhigh_red_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-teen-fhd" ,Sky High Teen
+http://cdn.iptvcinema.ru/lb0/skyhigh_teen_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-boom-fhd" ,Sky High Boom
+http://cdn.iptvcinema.ru/lb0/skyhigh_boom_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Nick
+http://cdn.iptvcinema.ru/lb0/skyhigh_nick_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Sky High Toon
+http://cdn.iptvcinema.ru/lb0/skyhigh_toon_s_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-jetix-hdr" ,Sky High Jetix
+http://cdn.iptvcinema.ru/lb0/skyhigh_jetix_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-bunny-hd" ,Sky High Bunny
+http://cdn.iptvcinema.ru/lb0/skyhigh_bunny_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="sky-high-junior-fhd" ,Sky High Junior
+http://cdn.iptvcinema.ru/lb0/skyhigh_junior_fhd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Легендарное
+http://cdn.iptvcinema.ru/kbc_legendary/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Кошмарное
+http://cdn.iptvcinema.ru/kbc_koshmarnoe/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Видак
+http://cdn.iptvcinema.ru/kbc_vidak/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Драматик
+http://cdn.iptvcinema.ru/kbc_dramatic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС 100500
+http://cdn.iptvcinema.ru/kbc_100500/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Элитные комедии
+http://cdn.iptvcinema.ru/kbc_elitecomedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Русская комедия
+http://cdn.iptvcinema.ru/kbc_russiancomedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС ВОВ
+http://cdn.iptvcinema.ru/kbc_bob/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Страна СССР
+http://cdn.iptvcinema.ru/kbc_stranaussr/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Шпионское
+http://cdn.iptvcinema.ru/kbc_shpionskoe/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Комиксы
+http://cdn.iptvcinema.ru/kbc_comics/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС History
+http://cdn.iptvcinema.ru/kbc_history/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Гай Риччи и Торантино
+http://cdn.iptvcinema.ru/kbc_gay/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Фантастика
+http://cdn.iptvcinema.ru/kbc_fantastic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Новый фильм
+http://cdn.iptvcinema.ru/kbc_newfilm/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Гоблин
+http://cdn.iptvcinema.ru/kbc_goblin/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Вестерн
+http://cdn.iptvcinema.ru/kbc_western/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС War
+http://cdn.iptvcinema.ru/kbc_war/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Музкино
+http://cdn.iptvcinema.ru/kbc_muskino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Животные
+http://cdn.iptvcinema.ru/kbc_animals/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Спортмикс
+http://cdn.iptvcinema.ru/kbc_sportmix/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Anlme
+http://cdn.iptvcinema.ru/kbc_anime/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КBC Семейная Анимация
+http://cdn.iptvcinema.ru/kbc_familyanimation/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Сказочный
+http://cdn.iptvcinema.ru/kbc_skazochni/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,КВС Союзмультзал
+http://cdn.iptvcinema.ru/kbc_soyuzmultzal/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-action" ,Oasis action
+http://cdn.iptvcinema.ru/lb0/oasis_action_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Alien+predator
+http://cdn.iptvcinema.ru/lb0/oasis_alien_predator_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Best of Dc
+http://cdn.iptvcinema.ru/lb0/oasis_best_of_dc_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Best of Marvel
+http://cdn.iptvcinema.ru/lb0/oasis_best_of_marvel_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-biography" ,Oasis Biography
+http://cdn.iptvcinema.ru/lb0/oasis_biography_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Celentano
+http://cdn.iptvcinema.ru/lb0/oasis_celentano_brando_connery_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-comedy" ,Oasis Comedy
+http://cdn.iptvcinema.ru/lb0/oasis_comedy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-detective" ,Oasis Detective
+http://cdn.iptvcinema.ru/lb0/oasis_detective_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-drama" ,Oasis Drama
+http://cdn.iptvcinema.ru/lb0/oasis_drama_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-family" ,Oasis Family
+http://cdn.iptvcinema.ru/lb0/oasis_family_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-horror" ,Oasis Horror
+http://cdn.iptvcinema.ru/lb0/oasis_horror_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasls Horror Comedy
+http://cdn.iptvcinema.ru/lb0/oasis_horror_comedy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-inenglish" ,Oasis In English
+http://cdn.iptvcinema.ru/lb0/oasis_in_english_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-mafia" ,Oasis Mafia
+http://cdn.iptvcinema.ru/lb0/oasis_mafia_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Melodrama
+http://cdn.iptvcinema.ru/lb0/oasis_melodrama_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-rusdrama" ,Oasis Rus Драма
+http://cdn.iptvcinema.ru/lb0/oasis_rus_drama_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis РусКомедии
+http://cdn.iptvcinema.ru/lb0/oasis_rus_comedy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Horrors 1970-1995
+http://cdn.iptvcinema.ru/lb0/oasis_horrors_1970_1995_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Руссериалы
+http://cdn.iptvcinema.ru/lb0/oasis_rus_serialy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis РусСериал Драма
+http://cdn.iptvcinema.ru/lb0/oasis_rus_serialy_drama_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasls Soviet Comedy
+http://cdn.iptvcinema.ru/lb0/oasis_soviet_comedy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis UFOs and Aliens
+http://cdn.iptvcinema.ru/lb0/oasis_ufos_and_aliens_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Великобританские сериалы
+http://cdn.iptvcinema.ru/lb0/oasis_uk_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-doctorkto" ,Oasis Доктор кто
+http://cdn.iptvcinema.ru/lb0/oasis_doctor_who_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-serkanbolat" ,Oasis Serkan Bolat
+http://cdn.iptvcinema.ru/lb0/oasis_serkan_bolat_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-koreanseries" ,Oasis Корейские Сериалы
+http://cdn.iptvcinema.ru/lb0/oasis_korean_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Кухня и Элеон
+http://cdn.iptvcinema.ru/lb0/oasis_kukhnya_eleon_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-latinamerica" ,Oasis Латиноамериканские сериалы
+http://cdn.iptvcinema.ru/lb0/oasis_latin_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis СашаТаня
+http://cdn.iptvcinema.ru/lb0/oasis_sasha_tanya_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-fitness" ,Oasis Фитнес
+http://cdn.iptvcinema.ru/lb0/oasis_fitnes_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-learnspanish" ,Oasis Учим Испанский
+http://cdn.iptvcinema.ru/lb0/oasis_uchim_ispanskiy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-learnenglish" ,Oasis Учим Английский
+http://cdn.iptvcinema.ru/lb0/oasis_uchim_angliyskiy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasls Учим Китайский
+http://cdn.iptvcinema.ru/lb0/oasis_uchim_kitayskiy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasls Рыбалка
+http://cdn.iptvcinema.ru/lb0/oasis_rybalka_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-ourplanet" ,Oasis Наша планета
+http://cdn.iptvcinema.ru/lb0/oasis_nasha_planeta_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasls Про животных
+http://cdn.iptvcinema.ru/lb0/oasis_pro_zhivotnyh_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-druz" ,Oasis Друзья Друзя
+http://cdn.iptvcinema.ru/lb0/oasis_druzya_druzya_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-survivetogether" ,Oasis Выжить вместе
+http://cdn.iptvcinema.ru/lb0/oasis_vyzhit_vmeste_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-chechnya" ,Oasis Чечня и Афган
+http://cdn.iptvcinema.ru/lb0/oasis_chechnya_afghan_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-fantastika" ,Oasis Фантастика
+http://cdn.iptvcinema.ru/lb0/oasis_fantasy_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-smallville" ,Oasis Тайны смолвиля
+http://cdn.iptvcinema.ru/lb0/oasis_smallville_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasls Американский сериал
+http://cdn.iptvcinema.ru/lb0/oasis_usa_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Супергерои.Сериалы
+http://cdn.iptvcinema.ru/lb0/oasis_super_hero_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-survival" ,Oasis Выживание
+http://cdn.iptvcinema.ru/lb0/oasis_vyzhivanie_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Cartoons
+http://cdn.iptvcinema.ru/lb0/oasis_cartoons_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-disneyclassic" ,Oasis Disney Classic
+http://cdn.iptvcinema.ru/lb0/oasis_disney_classic_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Мультсериалы
+http://cdn.iptvcinema.ru/lb0/oasis_disney_series_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Dororo + Demon Slayer HD
+http://cdn.iptvcinema.ru/lb0/oasis_dororo_demon_slayer_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis РусМульт
+http://cdn.iptvcinema.ru/lb0/oasis_rus_mult_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-losyash" ,Oasis Лосяш
+http://cdn.iptvcinema.ru/lb0/oasis_losyash_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-miyadzaki" ,Oasis Миядзаки
+http://cdn.iptvcinema.ru/lb0/oasis_miyazaki_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-squidward" ,Oasis Сквидвард
+http://cdn.iptvcinema.ru/lb0/oasis_squidward_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Oasis Том и Джерри
+http://cdn.iptvcinema.ru/lb0/oasis_tom_and_jerry_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-blocks" ,Oasis Blocks
+http://cdn.iptvcinema.ru/lb0/oasis_blocks_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="oasis-cherepashki" ,Oasis Черепашки Нинзя
+http://cdn.iptvcinema.ru/lb0/oasis_ninja_turtles_hd/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Боевик
+http://cdn.iptvcinema.ru/lb0/gm_boevik/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Кунг-фу
+http://cdn.iptvcinema.ru/lb0/gm_kungfu/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Комедия
+http://cdn.iptvcinema.ru/lb0/gm_comedy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Катастрофа
+http://cdn.iptvcinema.ru/lb0/gm_catastrophe/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Романтика
+http://cdn.iptvcinema.ru/lb0/gm_romantica/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Флора и Фауна
+http://cdn.iptvcinema.ru/lb0/gm_faunaflora/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Советский дубляж
+http://cdn.iptvcinema.ru/lb0/gm_sovietdub/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Советское кино
+http://cdn.iptvcinema.ru/lb0/gm_sovietkino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Советский Детектив
+http://cdn.iptvcinema.ru/lb0/gm_sovietdetective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Российский Детектив
+http://cdn.iptvcinema.ru/lb0/gm_rosdetective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Женский детектив
+http://cdn.iptvcinema.ru/lb0/gm_zhenskiydetective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Мужской детектив
+http://cdn.iptvcinema.ru/lb0/gm_muzhskoydetective/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Шерлок Холмс
+http://cdn.iptvcinema.ru/lb0/gm_sherlock/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Агата Кристи
+http://cdn.iptvcinema.ru/lb0/gm_agatakristi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Супергерои
+http://cdn.iptvcinema.ru/lb0/gm_supergeroy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Спецагенты
+http://cdn.iptvcinema.ru/lb0/gm_specagent/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Гиганты
+http://cdn.iptvcinema.ru/lb0/gm_giganti/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb НЛО
+http://cdn.iptvcinema.ru/lb0/gm_nlo/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Викинги
+http://cdn.iptvcinema.ru/lb0/gm_viking/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Мушкитеры
+http://cdn.iptvcinema.ru/lb0/gm_mushketyor/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Летопись
+http://cdn.iptvcinema.ru/lb0/gm_letopis/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Фэнтези
+http://cdn.iptvcinema.ru/lb0/gm_fantasy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Мистика
+http://cdn.iptvcinema.ru/lb0/gm_mystic/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Биография
+http://cdn.iptvcinema.ru/lb0/gm_biography/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Ужасы
+http://cdn.iptvcinema.ru/lb0/gm_uzhasi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Фантастика
+http://cdn.iptvcinema.ru/lb0/gm_fantastica/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Gb Мультфильм
+http://cdn.iptvcinema.ru/lb0/gm_multfilm/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,GB Советский мультфильм
+http://cdn.iptvcinema.ru/lb0/gm_sovietmult/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,GB Аниме
+http://cdn.iptvcinema.ru/lb0/gm_anime/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Простоквашино
+http://cdn.iptvcinema.ru/lb0/veneratv_prostokvashino/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Щенячий патруль
+http://cdn.iptvcinema.ru/lb0/veneratv_shenyachiy_patrul/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Чип и Дейл
+http://cdn.iptvcinema.ru/lb0/veneratv_chip_i_deil/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Чудеса на виражах
+http://cdn.iptvcinema.ru/lb0/veneratv_chudesa_na_virazhah/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Фиксики
+http://cdn.iptvcinema.ru/lb0/veneratv_fiksiki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Утиные истории
+http://cdn.iptvcinema.ru/lb0/veneratv_utinye_istorii/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera 3 Кота
+http://cdn.iptvcinema.ru/lb0/veneratv_tri_kota/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Том и Джерри
+http://cdn.iptvcinema.ru/lb0/veneratv_tom_i_jerry_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Суперкрошки
+http://cdn.iptvcinema.ru/lb0/veneratv_superkroshki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Смурфики
+http://cdn.iptvcinema.ru/lb0/veneratv_smurfiki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Смешарики
+http://cdn.iptvcinema.ru/lb0/veneratv_smeshariki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Симпсоны
+http://cdn.iptvcinema.ru/lb0/veneratv_simpsony/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera 101 Долматинец
+http://cdn.iptvcinema.ru/lb0/veneratv_101_dalmatinec/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Алладин
+http://cdn.iptvcinema.ru/lb0/veneratv_aladdin/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Барбоскины
+http://cdn.iptvcinema.ru/lb0/veneratv_barboskiny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Бивис и Батт
+http://cdn.iptvcinema.ru/lb0/veneratv_beavis_i_butt/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Эстрасенсы
+http://cdn.iptvcinema.ru/lb0/veneratv_ekstrasensy/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Воскресное утро
+http://cdn.iptvcinema.ru/lb0/veneratv_voskresnoe_utro_90h/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Вспыш и чудо
+http://cdn.iptvcinema.ru/lb0/veneratv_vspysh_i_chudo/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Вуди Вудпекер
+http://cdn.iptvcinema.ru/lb0/veneratv_vudi_vudpeker/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Гриффины
+http://cdn.iptvcinema.ru/lb0/veneratv_griffiny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Губка Боб
+http://cdn.iptvcinema.ru/lb0/veneratv_gubka_bob/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Свинка Пеппа
+http://cdn.iptvcinema.ru/lb0/veneratv_svinka_peppa/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Розовая пантера
+http://cdn.iptvcinema.ru/lb0/veneratv_rozovaya_pantera/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Рик и Морти
+http://cdn.iptvcinema.ru/lb0/veneratv_rik_i_morti/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Рапунцель
+http://cdn.iptvcinema.ru/lb0/veneratv_rapuncel/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Пчёлка Майя
+http://cdn.iptvcinema.ru/lb0/veneratv_pchelka_mayya/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Даша путешественница
+http://cdn.iptvcinema.ru/lb0/veneratv_dasha_puteshestvennica/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Детский мир
+http://cdn.iptvcinema.ru/lb0/veneratv_detskiy_mir_4k/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Енотки.Первые Слова
+http://cdn.iptvcinema.ru/lb0/veneratv_enotki_pervye_slova/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Еноты
+http://cdn.iptvcinema.ru/lb0/veneratv_enoty/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Мини
+http://cdn.iptvcinema.ru/lb0/veneratv_mini/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Леди Баг
+http://cdn.iptvcinema.ru/lb0/veneratv_lady_bug/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Крепыш и его команда
+http://cdn.iptvcinema.ru/lb0/veneratv_krepysh_i_komanda/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Корги по имени Моко
+http://cdn.iptvcinema.ru/lb0/veneratv_korgi_po_imeni_moko/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Микки Маус
+http://cdn.iptvcinema.ru/lb0/veneratv_mikki_maus/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Маша и Медведь
+http://cdn.iptvcinema.ru/lb0/veneratv_masha_i_medved/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Мишки Гамми
+http://cdn.iptvcinema.ru/lb0/veneratv_mishki_gammi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Подводная Одиссея
+http://cdn.iptvcinema.ru/lb0/veneratv_podvodnaya_odisseya/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Панда и Антилопа
+http://cdn.iptvcinema.ru/lb0/veneratv_panda_i_antilopa/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Очень страшные делишки
+http://cdn.iptvcinema.ru/lb0/veneratv_ochen_strannye_delishki/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Охотники за привидениями
+http://cdn.iptvcinema.ru/lb0/veneratv_ohotniki_za_privideniyami/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Venera Ну погоди
+http://cdn.iptvcinema.ru/lb0/veneratv_nu_pogodi/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Тимон и Пумба
+http://cdn.iptvcinema.ru/lb0/kernel_timonpumba/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Суперкрылья
+http://cdn.iptvcinema.ru/lb0/kernel_superwings/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Черный Плащ
+http://cdn.iptvcinema.ru/lb0/kernel_chyorniplash/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Гравити Фолз
+http://cdn.iptvcinema.ru/lb0/kernel_gravity/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Русалочка
+http://cdn.iptvcinema.ru/lb0/kernel_rusalochka/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Винни
+http://cdn.iptvcinema.ru/lb0/kernel_vinni/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Бен10
+http://cdn.iptvcinema.ru/lb0/kernel_benten/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Черепашки Ниндзя
+http://cdn.iptvcinema.ru/lb0/kernel_ninja/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Царевны
+http://cdn.iptvcinema.ru/lb0/kernel_carevny/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="kernel-speed" ,Kernel Скорость
+http://cdn.iptvcinema.ru/lb0/kernel_speed/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ"  tvg-id="kernel-robots" ,Kernel Роботы
+http://cdn.iptvcinema.ru/lb0/kernel_robots/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+#EXTINF:-1  group-title="КИНОТЕСТ" ,Kernel Мой маленький пони
+http://cdn.iptvcinema.ru/lb0/kernel_mylittlepony/index.m3u8?token=ZnVyaWt8fGJXRnVaR0Z5YVc0eE1URT0=
+
 #EXTINF:-1 group-title="ТВ ПЛЮС",Первый канал
 https://str2.tvcom.uz/111/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="ТВ ПЛЮС",Первый канал HD

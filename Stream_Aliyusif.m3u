@@ -363,12 +363,6 @@ https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/VP-NLRX.png" group-title="🇦🇿 Azərbaycan 🇦🇿",RESURRECTİON CHANNEL
 https://raw.githubusercontent.com/ibrahim9071/kick/refs/heads/main/streams/resurrection-channel-tv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/t4dFTfT5/file-00000000d8b0820aa890029a65dcc789.png",Kemal Sunal
-#EXTINF:0 tvg-logo="https://i.postimg.cc/BnYCpP6k/In-Shot-20250911-180524171.png" group-title="🇦🇿 Azərbaycan 🇦🇿",YANSIMA SİNEMA
-http://boztv.smartiptvworld.workers.dev/ysmtvmedya.m3u8
-#EXTINF:0 tvg-logo="https://i.postimg.cc/BnYCpP6k/In-Shot-20250911-180524171.png" group-title="🇦🇿 Azərbaycan 🇦🇿",YANSIMA MUZUK
-http://boztv.smartiptvworld.workers.dev/ymmusictv.m3u8
-#EXTINF:0 tvg-logo="https://i.postimg.cc/BnYCpP6k/In-Shot-20250911-180524171.png" group-title="🇦🇿 Azərbaycan 🇦🇿",YANSIMA DANS
-http://boztv.smartiptvworld.workers.dev/ymdanstv.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/R0Z5jL1w/photo-5386795171908882253-m-removebg-preview.png", Alvin Ovcu TV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
@@ -15847,6 +15841,1181 @@ https://cdn.rostelekom-cdn.sbs/live/QzcDFXHhtPebhHXK.m3u8
 #EXTINF:-1 tvg-id="kadr-mir" tvg-name="КАДР Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="КАДР",КАДР Мир
 https://cdn.rostelekom-cdn.sbs/live/PozL8HU5hRm1BjRO.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" ,CherTV Заруба + KinoMix
+http://kinowalk.hopto.org/dak3767_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" ,KinoMix
+http://kinowalk.hopto.org/yurich_kinomix_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" ,Kino Walk
+http://kinowalk.hopto.org/kinowalk_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Скрипач ТВ
+http://kinowalk.hopto.org/scripachtv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" ,Legion TV
+http://kinowalk.hopto.org/legion-tv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Video Arsenal
+http://kinowalk.hopto.org/videoarsenal_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", KinoJam
+http://kinowalk.hopto.org/kinojam_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Паранормальный Архив
+http://kinowalk.hopto.org/paranormal404_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Дикарка
+http://kinowalk.hopto.org/dikarka_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", KinoFilm
+http://kinowalk.hopto.org/poe2proxodim_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", VKTV HD CINEMA
+http://kinowalk.hopto.org/vktv_hd_cinema_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", VHS кино
+http://kinowalk.hopto.org/and7610_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", LifeZ
+http://kinowalk.hopto.org/zhekos_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", MилаШ
+http://kinowalk.hopto.org/milah_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", AlexVira
+http://kinowalk.hopto.org/alexvira_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", У КРАЯ БЕЗДНЫ
+http://kinowalk.hopto.org/ddator_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",  Priest Kod
+http://kinowalk.hopto.org/priest_kod_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Alex.Films
+http://kinowalk.hopto.org/alex.films_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", serial4u
+http://kinowalk.hopto.org/serial4u_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", SerialTV
+http://kinowalk.hopto.org/serialtv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Maksim Films
+http://kinowalk.hopto.org/mmaxim0vich_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", VHS Forever
+http://kinowalk.hopto.org/vhs-forever_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", ROMEO Video
+http://kinowalk.hopto.org/romeovideo_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Эквилибриум
+http://kinowalk.hopto.org/equilibrium_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", КОМЕДИИ 24/7
+http://kinowalk.hopto.org/cmexye4ku_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Serial Productions
+http://kinowalk.hopto.org/swat2k_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Video Channel
+http://kinowalk.hopto.org/video_channel_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Aisman
+http://kinowalk.hopto.org/aisman_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Kycman
+http://kinowalk.hopto.org/kycman_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Осторожно Модерн 2
+http://kinowalk.hopto.org/ostorozhnomodern2_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Wfliq
+http://kinowalk.hopto.org/wfliq_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", ChowAmigo
+http://kinowalk.hopto.org/chowamigo_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", TopMoment
+http://kinowalk.hopto.org/topmomentlive_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", VHS Power
+http://kinowalk.hopto.org/noir_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", АPRICUS
+http://kinowalk.hopto.org/apricus_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", IGROComp Films
+http://kinowalk.hopto.org/igrocomp_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", BOH
+http://kinowalk.hopto.org/boh_music_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Назад в СССР
+http://kinowalk.hopto.org/backtotheussr_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Solo ink
+http://kinowalk.hopto.org/soloink_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Akudji
+http://kinowalk.hopto.org/akudjitv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Baragozz_TV
+http://kinowalk.hopto.org/baragozz_tv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Мы из 90-х
+http://kinowalk.hopto.org/miiz90x_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", 𝕂𝔸ℂℂ𝔼𝕋𝔸
+http://kinowalk.hopto.org/vhs_kasseta_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Первый ряд
+http://kinowalk.hopto.org/perviryad_live%20
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",dj Zour
+http://kinowalk.hopto.org/zsmedia_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Kycman
+http://kinowalk.hopto.org/kycman_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Тоха Стрим
+http://kinowalk.hopto.org/toxa_stream_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Тоха Киноман
+http://kinowalk.hopto.org/kinomania_stream_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Игрун 1997
+http://kinowalk.hopto.org/igrun1997_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", lampoTV
+http://kinowalk.hopto.org/lampotv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Moviee Toper
+http://kinowalk.hopto.org/movietoper_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", Dimpon HD
+http://kinowalk.hopto.org/dimponhd_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , Kinolampa FHD
+http://kinowalk.hopto.org/kinolampa_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , Cinema Time FHD
+http://kinowalk.hopto.org/cinematime_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , Blockbusters Time FHD
+http://kinowalk.hopto.org/blockbusterstime_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , TimeToMovie FHD
+http://kinowalk.hopto.org/timetomovie_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , TimeToHorror FHD
+http://kinowalk.hopto.org/timetohorror_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , Video_Prokat FHD
+http://kinowalk.hopto.org/video_prokat_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , Малдер Всё ТВ
+http://kinowalk.hopto.org/maldrvsetv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", SeleCaoTV 1
+http://kinowalk.hopto.org/selecaotv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", SeleCaoTV 2
+http://kinowalk.hopto.org/selecaotv1_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",ВИДЕОКАССЕТА
+http://kinowalk.hopto.org/vhs90e_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",_izifox_
+http://kinowalk.hopto.org/izi_fox_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Kinoox
+http://kinowalk.hopto.org/kinoox_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",SеVаNz
+http://kinowalk.hopto.org/sevanz_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",У подруги
+http://kinowalk.hopto.org/ypodrugi_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",КиноСоседи
+http://kinowalk.hopto.org/channel_kinososedi_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",KINOFRESH
+http://kinowalk.hopto.org/club243251719_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",KinoLive24
+http://kinowalk.hopto.org/kinolive24_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Cinematique
+http://kinowalk.hopto.org/cinematique_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Сочи-ТВ
+http://kinowalk.hopto.org/sochi_tv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Dr_Coo
+http://kinowalk.hopto.org/dr_coo_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",ZOOOM_TV
+http://kinowalk.hopto.org/zooom_tv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",PianoBlack Play
+http://kinowalk.hopto.org/pianoblackplay_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",lampovoeTV
+http://kinowalk.hopto.org/lampovoetv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",STRIMACH
+http://kinowalk.hopto.org/strimach_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Йохан грохан
+http://kinowalk.hopto.org/johan_grohan_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Kurt_TV
+http://kinowalk.hopto.org/alexnnn_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",VHS store
+http://kinowalk.hopto.org/channel36774366_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",НОСТАЛЬГИЯ LIVE
+http://kinowalk.hopto.org/nostal77_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Мир Ехо
+http://kinowalk.hopto.org/mirdobro_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Mayhеm
+http://kinowalk.hopto.org/mayhem_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",МирКино
+http://kinowalk.hopto.org/ncd_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",grislytoe
+http://kinowalk.hopto.org/grislytoe_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",ХИТМАН ТВ
+http://kinowalk.hopto.org/xutmahtv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Kira_freak1993
+http://kinowalk.hopto.org/kirafreak_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Mr DRAGON live
+http://kinowalk.hopto.org/mrdragonlive_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",KinoБайт
+http://kinowalk.hopto.org/moviebytes_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Um!70-80-90
+http://kinowalk.hopto.org/umelyiretro_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", VB Российская Попса 80-90
+http://kinowalk.hopto.org/vbrusdancepops80_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺", VB Российские Сериалы HD
+https://183.giatvcdn.com/ssh101/ssh101/russerials/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",VB GH+RB
+http://kinowalk.hopto.org/gh_and_randb_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",VB Все в одном
+http://kinowalk.hopto.org/vb-all-in-one_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",VB Eurodance Hits 90s
+http://kinowalk.hopto.org/vb_edh90sanddh90s_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",TechnoDanceMusic
+http://kinowalk.hopto.org/technodancemusic_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",RetroMusic
+http://kinowalk.hopto.org/retromus_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Песни о любви
+http://kinowalk.hopto.org/meteor_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",БУДУ СМОТЕТЬ
+http://kinowalk.hopto.org/channel35772578_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",TopMoment TV
+http://kinowalk.hopto.org/topmoment_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",SANSEY_RU
+http://kinowalk.hopto.org/sansey_ru_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",CZM Music
+http://kinowalk.hopto.org/czmmusic_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",NZTV
+http://kinowalk.hopto.org/nztv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",MTV Old Россия
+http://kinowalk.hopto.org/vovanb_iptv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",OldClip TV
+http://kinowalk.hopto.org/oldclip_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",bstmsc
+http://kinowalk.hopto.org/bstmsc_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",mp4_collection
+http://kinowalk.hopto.org/mp4_collection_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Люська Ведьма
+http://kinowalk.hopto.org/lucyvedminaaaa_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",RE_BOOT
+http://kinowalk.hopto.org/re_boot_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",sever_tv
+http://kinowalk.hopto.org/severtv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",1st_witch
+http://kinowalk.hopto.org/witch_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Фильмоскоп
+http://kinowalk.hopto.org/filmscope_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",FilmsSerialsEveryDay
+http://kinowalk.hopto.org/filmsserialseveryday_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Киномульт_HD
+http://kinowalk.hopto.org/kinomult_hd_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",NEZABUDKA
+http://kinowalk.hopto.org/nezabudka_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",FRXNKL1N
+http://kinowalk.hopto.org/frxnkl1n_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",MetalAlex
+http://kinowalk.hopto.org/metalalex_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Кладовая Фильмов
+http://kinowalk.hopto.org/skladfilm_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",NeoVision TV
+http://kinowalk.hopto.org/neovisiontv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",кино кино кино
+http://kinowalk.hopto.org/kinopro_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Play 4 Fun
+http://kinowalk.hopto.org/play4fun_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",ВАСЬКИНЫ ЗАБАВЫ
+http://kinowalk.hopto.org/poe2proxodim_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Solo ink
+http://kinowalk.hopto.org/soloink_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Kinowalk prime
+http://kinowalk.hopto.org/kinowalk_prime_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",Мультфильмы VHS
+http://kinowalk.hopto.org/myvhs_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" tvg-id="" group-title="🐺KINOWALK🐺",DVD Online
+http://kinowalk.hopto.org/kinostream_rezerv_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , Play 4 Fun
+http://kinowalk.hopto.org/play4fun_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , FoxKids-Remastered
+http://kinowalk.hopto.org/foxkids_remastered_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" , Disney Онлайн
+http://kinowalk.hopto.org/kanaldisneyonline_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" ,Cartoons VHS-ка
+http://kinowalk.hopto.org/myvhs_live
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SDxmjGLY/image-14.png" group-title="🐺KINOWALK🐺" ,  MAKARSTRIM
+http://kinowalk.hopto.org/makarstrim_live
+
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Анатомия страсти 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/hJ7Q3WneonQjSUeo.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Бандитский Петербург 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/WSoNy3JfUgFm3san.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Биографии 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/FKojTUxCF4_hR3PL.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Боевики 90-х 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/JyVbI3qjxjOmH3Hx.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Бригада 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/P6vmN-cWiVEpq_-h.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Британское кино 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/w1agkYAcQmP_enK_.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Великолепный век 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/XB8bfjyWe2wifwDx.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Во все тяжкие 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/PGD3hz6O1oZTiRRx.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Документальное 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Tr_EoAp_INAeKUpI.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Драма 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/9t3fFqQURjfkH1gY.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Друзья 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/ATEgseh1c9NAmt1K.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Европа 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/RR18vArL3yKRi_vC.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Интерны 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/UwFjR8BWBCaY4dhU.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Испания и Латинская Америка 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/MDYpq8LO8H9SSnOd.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Итальянское кино 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/SZ7C4SIGO9F5aenh.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Как я встретил вашу маму
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Ps3d9p51saeE_4v6.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Каменская
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/J9caM-gx-IovDIS2.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Касл 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/w6f9aekj4glDMWKl.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Кино 2010-х 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/q9npqitmjNPJaEup.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Кино 90-х 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/S7L0x8e8cObLi0yc.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Клиника 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/TU5pTK_ONmWjs5rH.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Кости
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/-IY_R1oMCnGpW9C8.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Кухня
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/i9rzikRXtw-9PuBL.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Менталист 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Xx0-ieuGp7za1-ZB.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Ментовские войны 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/TWYtdjoscp5jTd37.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Мыслить как преступник 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/l_-ePrSYkrOGRsKL.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Нуар 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/y3RP4IEqqJ6qWnFT.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Отчаянные домохозяйки 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/3OrSwXBHTDxGvuFN.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Постучись в мою дверь
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/muB9A9wQjSNoS5PA.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Пёс 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/vag-cggwXOXKubst.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Реальные пацаны
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/1-Iz-opObGiomZOp.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Роуд-муви 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/jazkWsPIL4G4UxpF.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Русские мелодрамы 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/6Zk_Joeb-oC-kIJG.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Склифосовский 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/rNIVbXWWH4KqDKH5.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - След 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/kHDdaoMX1bvNB3Cv.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Солдаты 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/o0-EuaX8copdI47K.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Спорт-кино 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Ixu35orzmA1Xqybn.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Судебные драмы 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/LyCIeCz19_iLBSSk.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Тайны следствия 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/4hFYHSP0r1yPmN2h.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Теория большого взрыва 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/wtfc-cZGzecH1NFg.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Улицы разбитых фонарей 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/VI6ElcWfUI9lWqC5.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Универ 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/hRkylz7ZlQfUbXu0.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Физрук 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/CfAld7nLPtZQ5uTC.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Французское кино 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/Gh2HD_A2PHn8jAMs.m3u8
+#EXTINF:-1  group-title="ЧЕБУР ТЕСТ" ,ЧЕБУР ТВ - Чёрная любовь 
+#EXTVLCOPT:http-user-agent=Donate BTC 1MJox7hyXrXNqr1h4BpihqzHiz7Qy9hqZS
+#EXTVLCOPT:network-caching=1000
+https://cdn.rostelekom-cdn.sbs/live/C_jdf1kCgU0oxF4W.m3u8
+#EXTINF:-1 tvg-id="kinohit" tvg-name="ANTENNA Кинохит" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kinohit/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кинохит
+https://cdn.rostelekom-cdn.sbs/live/vlCdeFc0z42zLAnB.m3u8
+#EXTINF:-1 tvg-id="fantastika" tvg-name="ANTENNA Фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fantastika/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Фантастика
+https://cdn.rostelekom-cdn.sbs/live/Xrwk9jYYFhkdyZ-b.m3u8
+#EXTINF:-1 tvg-id="premiera" tvg-name="ANTENNA Премьера" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/premiera/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Премьера
+https://cdn.rostelekom-cdn.sbs/live/blgXzlniUkYlfwlQ.m3u8
+#EXTINF:-1 tvg-id="triller" tvg-name="ANTENNA Триллер" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/triller/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Триллер
+https://cdn.rostelekom-cdn.sbs/live/JbQT8T_1v3dno78r.m3u8
+#EXTINF:-1 tvg-id="kriminal" tvg-name="ANTENNA Криминальная Россия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Криминальная Россия
+https://cdn.rostelekom-cdn.sbs/live/KGJLbz0se9s_q7H2.m3u8
+#EXTINF:-1 tvg-id="komedii" tvg-name="ANTENNA Комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Комедии
+https://cdn.rostelekom-cdn.sbs/live/fulUev5UY2h8pgZ4.m3u8
+#EXTINF:-1 tvg-id="boeviki" tvg-name="ANTENNA Боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Боевики
+https://cdn.rostelekom-cdn.sbs/live/CMKKP68lAWh5vJ0k.m3u8
+#EXTINF:-1 tvg-id="uzhasy" tvg-name="ANTENNA Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Ужасы
+https://cdn.rostelekom-cdn.sbs/live/vNLXm8BQ5Lq4qcg3.m3u8
+#EXTINF:-1 tvg-id="melodramy" tvg-name="ANTENNA Мелодрамы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/melodramy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мелодрамы
+https://cdn.rostelekom-cdn.sbs/live/JEemcShZ_L4YPU28.m3u8
+#EXTINF:-1 tvg-id="multfilmy" tvg-name="ANTENNA Мультфильмы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мультфильмы
+https://cdn.rostelekom-cdn.sbs/live/-r4tCWVkzXrXLvfm.m3u8
+#EXTINF:-1 tvg-id="voennye" tvg-name="ANTENNA Военные" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Военные
+https://cdn.rostelekom-cdn.sbs/live/sdJrputVIdMnllYB.m3u8
+#EXTINF:-1 tvg-id="detektivy" tvg-name="ANTENNA Детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Детективы
+https://cdn.rostelekom-cdn.sbs/live/ZnV9HiwF6L66cE0z.m3u8
+#EXTINF:-1 tvg-id="priklyucheniya" tvg-name="ANTENNA Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Приключения
+https://cdn.rostelekom-cdn.sbs/live/RhrC3m8SabgHdSo4.m3u8
+#EXTINF:-1 tvg-id="fentezi" tvg-name="ANTENNA Фэнтези" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Фэнтези
+https://cdn.rostelekom-cdn.sbs/live/Yngjiy8_8j-8LHOM.m3u8
+#EXTINF:-1 tvg-id="dlya-semi" tvg-name="ANTENNA Для всей семьи" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Для всей семьи
+https://cdn.rostelekom-cdn.sbs/live/dDWgD8OT2gT5bNFd.m3u8
+#EXTINF:-1 tvg-id="detskoe" tvg-name="ANTENNA Детское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Детское кино
+https://cdn.rostelekom-cdn.sbs/live/6mP3MMInozvddVyn.m3u8
+#EXTINF:-1 tvg-id="vesterny" tvg-name="ANTENNA Вестерны" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Вестерны
+https://cdn.rostelekom-cdn.sbs/live/WfHMrT0ALgT-ODew.m3u8
+#EXTINF:-1 tvg-id="myuzikly" tvg-name="ANTENNA Мюзиклы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/myuzikly/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мюзиклы
+https://cdn.rostelekom-cdn.sbs/live/eyFP6Y3sdY_TJNlY.m3u8
+#EXTINF:-1 tvg-id="biografii" tvg-name="ANTENNA Биографии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/biografii/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Биографии
+https://cdn.rostelekom-cdn.sbs/live/FKojTUxCF4_hR3PL.m3u8
+#EXTINF:-1 tvg-id="istoriya" tvg-name="ANTENNA История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - История
+https://cdn.rostelekom-cdn.sbs/live/vHPXc8aYGAWd33yP.m3u8
+#EXTINF:-1 tvg-id="sport-kino" tvg-name="ANTENNA Спорт-кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sport-kino/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Спорт-кино
+https://cdn.rostelekom-cdn.sbs/live/Ixu35orzmA1Xqybn.m3u8
+#EXTINF:-1 tvg-id="dokumentalnoe" tvg-name="ANTENNA Документальное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dokumentalnoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Документальное
+https://cdn.rostelekom-cdn.sbs/live/Tr_EoAp_INAeKUpI.m3u8
+#EXTINF:-1 tvg-id="anime" tvg-name="ANTENNA Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Аниме
+https://cdn.rostelekom-cdn.sbs/live/YqX-FM8rUvwU2VlQ.m3u8
+#EXTINF:-1 tvg-id="sovetskie-komedii" tvg-name="ANTENNA Советские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-komedii/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Советские комедии
+https://cdn.rostelekom-cdn.sbs/live/domc4vNAQiOkVADH.m3u8
+#EXTINF:-1 tvg-id="sovetskoe" tvg-name="ANTENNA Советское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Советское кино
+https://cdn.rostelekom-cdn.sbs/live/WpPgqMhlr3kbcAGQ.m3u8
+#EXTINF:-1 tvg-id="vov" tvg-name="ANTENNA Великая Отечественная" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Великая Отечественная
+https://cdn.rostelekom-cdn.sbs/live/oRkeL0SqJ1e9SL2a.m3u8
+#EXTINF:-1 tvg-id="skazki" tvg-name="ANTENNA Сказки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Сказки
+https://cdn.rostelekom-cdn.sbs/live/us9v4q142PZGCnxk.m3u8
+#EXTINF:-1 tvg-id="rossiyskoe" tvg-name="ANTENNA Российское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Российское кино
+https://cdn.rostelekom-cdn.sbs/live/LZfshuxUjPBZRNC7.m3u8
+#EXTINF:-1 tvg-id="indiyskoe" tvg-name="ANTENNA Индийское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/indiyskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Индийское кино
+https://cdn.rostelekom-cdn.sbs/live/Q_s6CWr1JxeynUMQ.m3u8
+#EXTINF:-1 tvg-id="kriminal-film" tvg-name="ANTENNA Криминал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Криминал
+https://cdn.rostelekom-cdn.sbs/live/CblY04LUmjiCVTUU.m3u8
+#EXTINF:-1 tvg-id="aziatskie-uzhasy" tvg-name="ANTENNA Азиатские ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Азиатские ужасы
+https://cdn.rostelekom-cdn.sbs/live/OujBUSyaDMvp75iX.m3u8
+#EXTINF:-1 tvg-id="koreyskoe" tvg-name="ANTENNA Корейское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Корейское кино
+https://cdn.rostelekom-cdn.sbs/live/WyBTFKR2TZ1S6hHu.m3u8
+#EXTINF:-1 tvg-id="yaponskoe" tvg-name="ANTENNA Японское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Японское кино
+https://cdn.rostelekom-cdn.sbs/live/8UizFF0QDAC0bKDj.m3u8
+#EXTINF:-1 tvg-id="kitay" tvg-name="ANTENNA Китай и Гонконг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Китай и Гонконг
+https://cdn.rostelekom-cdn.sbs/live/-059wHY_1WOt23Hz.m3u8
+#EXTINF:-1 tvg-id="francuzskoe" tvg-name="ANTENNA Французское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/francuzskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Французское кино
+https://cdn.rostelekom-cdn.sbs/live/Gh2HD_A2PHn8jAMs.m3u8
+#EXTINF:-1 tvg-id="italyanskoe" tvg-name="ANTENNA Итальянское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/italyanskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Итальянское кино
+https://cdn.rostelekom-cdn.sbs/live/SZ7C4SIGO9F5aenh.m3u8
+#EXTINF:-1 tvg-id="britanskoe" tvg-name="ANTENNA Британское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/britanskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Британское кино
+https://cdn.rostelekom-cdn.sbs/live/w1agkYAcQmP_enK_.m3u8
+#EXTINF:-1 tvg-id="ispanskoe" tvg-name="ANTENNA Испания и Латинская Америка" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ispanskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Испания и Латинская Америка
+https://cdn.rostelekom-cdn.sbs/live/MDYpq8LO8H9SSnOd.m3u8
+#EXTINF:-1 tvg-id="skandinavskoe" tvg-name="ANTENNA Скандинавское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Скандинавское кино
+https://cdn.rostelekom-cdn.sbs/live/GtghG7VnSzM7V7Z9.m3u8
+#EXTINF:-1 tvg-id="nemeckoe" tvg-name="ANTENNA Немецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Немецкое кино
+https://cdn.rostelekom-cdn.sbs/live/s9iV0d-Vf9d6e9iB.m3u8
+#EXTINF:-1 tvg-id="boeviki-90s" tvg-name="ANTENNA Боевики 90-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki-90s/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Боевики 90-х
+https://cdn.rostelekom-cdn.sbs/live/JyVbI3qjxjOmH3Hx.m3u8
+#EXTINF:-1 tvg-id="80s" tvg-name="ANTENNA Кино 80-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кино 80-х
+https://cdn.rostelekom-cdn.sbs/live/2VUsBXNQtNI-d8c-.m3u8
+#EXTINF:-1 tvg-id="90s" tvg-name="ANTENNA Кино 90-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/90s/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кино 90-х
+https://cdn.rostelekom-cdn.sbs/live/S7L0x8e8cObLi0yc.m3u8
+#EXTINF:-1 tvg-id="2000s" tvg-name="ANTENNA Кино 2000-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кино 2000-х
+https://cdn.rostelekom-cdn.sbs/live/QSvoOrAv3KLqD8GU.m3u8
+#EXTINF:-1 tvg-id="novinki" tvg-name="ANTENNA Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Новинки
+https://cdn.rostelekom-cdn.sbs/live/ekBH31eCvkWqd2xB.m3u8
+#EXTINF:-1 tvg-id="retro-kino" tvg-name="ANTENNA Ретро" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Ретро
+https://cdn.rostelekom-cdn.sbs/live/WLKr_7gbwKP3t_7j.m3u8
+#EXTINF:-1 tvg-id="romkom" tvg-name="ANTENNA Романтические комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Романтические комедии
+https://cdn.rostelekom-cdn.sbs/live/SUeT4Qb4B7M7f7V6.m3u8
+#EXTINF:-1 tvg-id="krimkom" tvg-name="ANTENNA Криминальные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/krimkom/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Криминальные комедии
+https://cdn.rostelekom-cdn.sbs/live/dipArnHaeCKd8TPZ.m3u8
+#EXTINF:-1 tvg-id="komedii-uzhasov" tvg-name="ANTENNA Комедии ужасов" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Комедии ужасов
+https://cdn.rostelekom-cdn.sbs/live/j1kN3vNrmxTqrEe-.m3u8
+#EXTINF:-1 tvg-id="mistika" tvg-name="ANTENNA Мистика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mistika/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мистика
+https://cdn.rostelekom-cdn.sbs/live/WS2PIRGjmMZ9Vr0j.m3u8
+#EXTINF:-1 tvg-id="semeynye-komedii" tvg-name="ANTENNA Семейные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Семейные комедии
+https://cdn.rostelekom-cdn.sbs/live/T8OKfQwINewbGqRU.m3u8
+#EXTINF:-1 tvg-id="novogodnee" tvg-name="ANTENNA Новогоднее кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Новогоднее кино
+https://cdn.rostelekom-cdn.sbs/live/yuQ8pNzm2sdXqcw-.m3u8
+#EXTINF:-1 tvg-id="realnye-sobytiya" tvg-name="ANTENNA По реальным событиям" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/realnye-sobytiya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - По реальным событиям
+https://cdn.rostelekom-cdn.sbs/live/SIz08uzDlMjJPedV.m3u8
+#EXTINF:-1 tvg-id="kosmos" tvg-name="ANTENNA Космос и будущее" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kosmos/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Космос и будущее
+https://cdn.rostelekom-cdn.sbs/live/azmF52GgMUXXWtCe.m3u8
+#EXTINF:-1 tvg-id="top-rating" tvg-name="ANTENNA Высокий рейтинг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/top-rating/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Высокий рейтинг
+https://cdn.rostelekom-cdn.sbs/live/DXtnYCS6ncFUaeTa.m3u8
+#EXTINF:-1 tvg-id="psy-trillery" tvg-name="ANTENNA Психологические триллеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/psy-trillery/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Психологические триллеры
+https://cdn.rostelekom-cdn.sbs/live/Lk2hIPauD5eKfXeO.m3u8
+#EXTINF:-1 tvg-id="shpionskoe" tvg-name="ANTENNA Шпионское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Шпионское кино
+https://cdn.rostelekom-cdn.sbs/live/_YtXN3-Jku7jxc7I.m3u8
+#EXTINF:-1 tvg-id="katastrofy" tvg-name="ANTENNA Фильмы-катастрофы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Фильмы-катастрофы
+https://cdn.rostelekom-cdn.sbs/live/wV5PrWCmXS3Z0390.m3u8
+#EXTINF:-1 tvg-id="vyzhivanie" tvg-name="ANTENNA Выживание" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Выживание
+https://cdn.rostelekom-cdn.sbs/live/xZPglW7GH2fhGRDo.m3u8
+#EXTINF:-1 tvg-id="ogrableniya" tvg-name="ANTENNA Ограбления" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Ограбления
+https://cdn.rostelekom-cdn.sbs/live/jkO6eZS4UKe4QdGc.m3u8
+#EXTINF:-1 tvg-id="tyurma" tvg-name="ANTENNA Тюрьма и побег" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Тюрьма и побег
+https://cdn.rostelekom-cdn.sbs/live/ZKrUG_fPBNKzZflp.m3u8
+#EXTINF:-1 tvg-id="mafiya" tvg-name="ANTENNA Мафия и гангстеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мафия и гангстеры
+https://cdn.rostelekom-cdn.sbs/live/FMTy8anzIGArGEwN.m3u8
+#EXTINF:-1 tvg-id="sudebnye" tvg-name="ANTENNA Судебные драмы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sudebnye/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Судебные драмы
+https://cdn.rostelekom-cdn.sbs/live/LyCIeCz19_iLBSSk.m3u8
+#EXTINF:-1 tvg-id="monstry" tvg-name="ANTENNA Монстры и зомби" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Монстры и зомби
+https://cdn.rostelekom-cdn.sbs/live/pBn8BBA05KpFPT94.m3u8
+#EXTINF:-1 tvg-id="supergeroi" tvg-name="ANTENNA Супергерои" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Супергерои
+https://cdn.rostelekom-cdn.sbs/live/-CUgiaZxbAk2eMY6.m3u8
+#EXTINF:-1 tvg-id="boevye-iskusstva" tvg-name="ANTENNA Боевые искусства" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Боевые искусства
+https://cdn.rostelekom-cdn.sbs/live/CrcxkQfy9VYVDojF.m3u8
+#EXTINF:-1 tvg-id="podrostki" tvg-name="ANTENNA Подростковое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Подростковое кино
+https://cdn.rostelekom-cdn.sbs/live/3_8dB72wVD2pM0Vs.m3u8
+#EXTINF:-1 tvg-id="noir" tvg-name="ANTENNA Нуар" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Нуар
+https://cdn.rostelekom-cdn.sbs/live/0dbJO3wR2aIuo8jv.m3u8
+#EXTINF:-1 tvg-id="zhenskoe" tvg-name="ANTENNA Женское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/zhenskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Женское кино
+https://cdn.rostelekom-cdn.sbs/live/8hUqzAFgTPxzOUkp.m3u8
+#EXTINF:-1 tvg-id="epos" tvg-name="ANTENNA Эпосы и легенды" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Эпосы и легенды
+https://cdn.rostelekom-cdn.sbs/live/edHuPooVHrTMBQ1H.m3u8
+#EXTINF:-1 tvg-id="pro-zhivotnyh" tvg-name="ANTENNA Про животных" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/pro-zhivotnyh/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Про животных
+https://cdn.rostelekom-cdn.sbs/live/vSMGN-JbHZyBG2wN.m3u8
+#EXTINF:-1 tvg-id="gollivud-klassika" tvg-name="ANTENNA Голливудская классика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Голливудская классика
+https://cdn.rostelekom-cdn.sbs/live/LJDBtZavTq8dS7k1.m3u8
+#EXTINF:-1 tvg-id="tureckoe" tvg-name="ANTENNA Турецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Турецкое кино
+https://cdn.rostelekom-cdn.sbs/live/LYP3Mho9L9ISMRvB.m3u8
+#EXTINF:-1 tvg-id="kanada-avstraliya" tvg-name="ANTENNA Канада и Австралия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kanada-avstraliya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Канада и Австралия
+https://cdn.rostelekom-cdn.sbs/live/K0Mk0PuEAMtXfy4A.m3u8
+#EXTINF:-1 tvg-id="vostochnaya-evropa" tvg-name="ANTENNA Восточная Европа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Восточная Европа
+https://cdn.rostelekom-cdn.sbs/live/kR1RNwXvfnHbMGYu.m3u8
+#EXTINF:-1 tvg-id="70s" tvg-name="ANTENNA Кино 70-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кино 70-х
+https://cdn.rostelekom-cdn.sbs/live/tAZfknkEExk-URjh.m3u8
+#EXTINF:-1 tvg-id="2010s" tvg-name="ANTENNA Кино 2010-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2010s/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кино 2010-х
+https://cdn.rostelekom-cdn.sbs/live/q9npqitmjNPJaEup.m3u8
+#EXTINF:-1 tvg-id="ekranizacii" tvg-name="ANTENNA Экранизации" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ekranizacii/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Экранизации
+https://cdn.rostelekom-cdn.sbs/live/RKRtUzNTeLbBIDK0.m3u8
+#EXTINF:-1 tvg-id="road-movie" tvg-name="ANTENNA Роуд-муви" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/road-movie/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Роуд-муви
+https://cdn.rostelekom-cdn.sbs/live/jazkWsPIL4G4UxpF.m3u8
+#EXTINF:-1 tvg-id="komedii-boeviki" tvg-name="ANTENNA Комедийные боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Комедийные боевики
+https://cdn.rostelekom-cdn.sbs/live/eqRusWOAUBB1_NWm.m3u8
+#EXTINF:-1 tvg-id="russkie-melodramy" tvg-name="ANTENNA Русские мелодрамы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-melodramy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Русские мелодрамы
+https://cdn.rostelekom-cdn.sbs/live/6Zk_Joeb-oC-kIJG.m3u8
+#EXTINF:-1 tvg-id="amoral" tvg-name="ANTENNA Аморал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Аморал
+https://cdn.rostelekom-cdn.sbs/live/ZFmUHaOqAYWPX2hX.m3u8
+#EXTINF:-1 tvg-id="russkie-komedii" tvg-name="ANTENNA Российские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Российские комедии
+https://cdn.rostelekom-cdn.sbs/live/7iXHaVQsyyJhr9-G.m3u8
+#EXTINF:-1 tvg-id="sovetskie-detektivy" tvg-name="ANTENNA Советские детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Советские детективы
+https://cdn.rostelekom-cdn.sbs/live/Mu1sKSmeLWTlhHgh.m3u8
+#EXTINF:-1 tvg-id="aziatskie-boeviki" tvg-name="ANTENNA Азиатские боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Азиатские боевики
+https://cdn.rostelekom-cdn.sbs/live/58lpE2GiC6ZWM3yy.m3u8
+#EXTINF:-1 tvg-id="retro-fantastika" tvg-name="ANTENNA Ретро-фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Ретро-фантастика
+https://cdn.rostelekom-cdn.sbs/live/LGIMx9sPoTKpr9zm.m3u8
+#EXTINF:-1 tvg-id="eshe-soldaty" tvg-name="ещё Солдаты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-soldaty/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Солдаты
+https://cdn.rostelekom-cdn.sbs/live/o0-EuaX8copdI47K.m3u8
+#EXTINF:-1 tvg-id="eshe-interny" tvg-name="ещё Интерны" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-interny/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Интерны
+https://cdn.rostelekom-cdn.sbs/live/UwFjR8BWBCaY4dhU.m3u8
+#EXTINF:-1 tvg-id="eshe-univer" tvg-name="ещё Универ" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-univer/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Универ
+https://cdn.rostelekom-cdn.sbs/live/hRkylz7ZlQfUbXu0.m3u8
+#EXTINF:-1 tvg-id="eshe-schastlivy-vmeste" tvg-name="ещё Счастливы вместе" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-schastlivy-vmeste/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Счастливы вместе
+https://cdn.rostelekom-cdn.sbs/live/86uKxnDoLve9ZSoi.m3u8
+#EXTINF:-1 tvg-id="eshe-papiny-dochki" tvg-name="ещё Папины дочки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-papiny-dochki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Папины дочки
+https://cdn.rostelekom-cdn.sbs/live/SduJJJZCSmCYKwyD.m3u8
+#EXTINF:-1 tvg-id="eshe-kuhnya" tvg-name="ещё Кухня" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-kuhnya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кухня
+https://cdn.rostelekom-cdn.sbs/live/i9rzikRXtw-9PuBL.m3u8
+#EXTINF:-1 tvg-id="eshe-voroniny" tvg-name="ещё Воронины" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-voroniny/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Воронины
+https://cdn.rostelekom-cdn.sbs/live/DX3LUBHskSY-Xiwl.m3u8
+#EXTINF:-1 tvg-id="eshe-svaty" tvg-name="ещё Сваты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-svaty/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Сваты
+https://cdn.rostelekom-cdn.sbs/live/72fK66eh5lJAzD5r.m3u8
+#EXTINF:-1 tvg-id="eshe-gluhar" tvg-name="ещё Глухарь" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-gluhar/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Глухарь
+https://cdn.rostelekom-cdn.sbs/live/QRNUBXg5fwuraVSI.m3u8
+#EXTINF:-1 tvg-id="eshe-ulicy-razbityh-fonarey" tvg-name="ещё Улицы разбитых фонарей" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-ulicy-razbityh-fonarey/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Улицы разбитых фонарей
+https://cdn.rostelekom-cdn.sbs/live/VI6ElcWfUI9lWqC5.m3u8
+#EXTINF:-1 tvg-id="eshe-mentovskie-voyny" tvg-name="ещё Ментовские войны" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-mentovskie-voyny/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Ментовские войны
+https://cdn.rostelekom-cdn.sbs/live/TWYtdjoscp5jTd37.m3u8
+#EXTINF:-1 tvg-id="eshe-sled" tvg-name="ещё След" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-sled/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - След
+https://cdn.rostelekom-cdn.sbs/live/kHDdaoMX1bvNB3Cv.m3u8
+#EXTINF:-1 tvg-id="eshe-tayny-sledstviya" tvg-name="ещё Тайны следствия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-tayny-sledstviya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Тайны следствия
+https://cdn.rostelekom-cdn.sbs/live/4hFYHSP0r1yPmN2h.m3u8
+#EXTINF:-1 tvg-id="eshe-kamenskaya" tvg-name="ещё Каменская" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-kamenskaya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Каменская
+https://cdn.rostelekom-cdn.sbs/live/J9caM-gx-IovDIS2.m3u8
+#EXTINF:-1 tvg-id="eshe-banditskiy-peterburg" tvg-name="ещё Бандитский Петербург" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-banditskiy-peterburg/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Бандитский Петербург
+https://cdn.rostelekom-cdn.sbs/live/WSoNy3JfUgFm3san.m3u8
+#EXTINF:-1 tvg-id="eshe-brigada" tvg-name="ещё Бригада" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-brigada/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Бригада
+https://cdn.rostelekom-cdn.sbs/live/P6vmN-cWiVEpq_-h.m3u8
+#EXTINF:-1 tvg-id="eshe-vozvraschenie-muhtara" tvg-name="ещё Возвращение Мухтара" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-vozvraschenie-muhtara/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Возвращение Мухтара
+https://cdn.rostelekom-cdn.sbs/live/p5x4yGWnaMnJhznS.m3u8
+#EXTINF:-1 tvg-id="eshe-morskie-dyavoly" tvg-name="ещё Морские дьяволы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-morskie-dyavoly/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Морские дьяволы
+https://cdn.rostelekom-cdn.sbs/live/QQqrDEEdUGzBKMOH.m3u8
+#EXTINF:-1 tvg-id="eshe-dalnoboyschiki" tvg-name="ещё Дальнобойщики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-dalnoboyschiki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Дальнобойщики
+https://cdn.rostelekom-cdn.sbs/live/Vb7n6Q2p0Ehl6bNH.m3u8
+#EXTINF:-1 tvg-id="eshe-pes" tvg-name="ещё Пёс" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-pes/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Пёс
+https://cdn.rostelekom-cdn.sbs/live/vag-cggwXOXKubst.m3u8
+#EXTINF:-1 tvg-id="eshe-realnye-pacany" tvg-name="ещё Реальные пацаны" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-realnye-pacany/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Реальные пацаны
+https://cdn.rostelekom-cdn.sbs/live/1-Iz-opObGiomZOp.m3u8
+#EXTINF:-1 tvg-id="eshe-fizruk" tvg-name="ещё Физрук" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-fizruk/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Физрук
+https://cdn.rostelekom-cdn.sbs/live/CfAld7nLPtZQ5uTC.m3u8
+#EXTINF:-1 tvg-id="eshe-sklifosovskiy" tvg-name="ещё Склифосовский" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-sklifosovskiy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Склифосовский
+https://cdn.rostelekom-cdn.sbs/live/rNIVbXWWH4KqDKH5.m3u8
+#EXTINF:-1 tvg-id="eshe-ne-rodis-krasivoy" tvg-name="ещё Не родись красивой" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-ne-rodis-krasivoy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Не родись красивой
+https://cdn.rostelekom-cdn.sbs/live/3HyIp5amAOzpVNYA.m3u8
+#EXTINF:-1 tvg-id="eshe-moya-prekrasnaya-nyanya" tvg-name="ещё Моя прекрасная няня" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-moya-prekrasnaya-nyanya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Моя прекрасная няня
+https://cdn.rostelekom-cdn.sbs/live/v-pqKgRrIesOL5l7.m3u8
+#EXTINF:-1 tvg-id="eshe-druzya" tvg-name="ещё Друзья" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-druzya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Друзья
+https://cdn.rostelekom-cdn.sbs/live/ATEgseh1c9NAmt1K.m3u8
+#EXTINF:-1 tvg-id="eshe-teoriya-bolshogo-vzryva" tvg-name="ещё Теория большого взрыва" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-teoriya-bolshogo-vzryva/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Теория большого взрыва
+https://cdn.rostelekom-cdn.sbs/live/wtfc-cZGzecH1NFg.m3u8
+#EXTINF:-1 tvg-id="eshe-doktor-haus" tvg-name="ещё Доктор Хаус" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-doktor-haus/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Доктор Хаус
+https://cdn.rostelekom-cdn.sbs/live/9c4e8IY_ngyQfMhf.m3u8
+#EXTINF:-1 tvg-id="eshe-klinika" tvg-name="ещё Клиника" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-klinika/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Клиника
+https://cdn.rostelekom-cdn.sbs/live/TU5pTK_ONmWjs5rH.m3u8
+#EXTINF:-1 tvg-id="eshe-kak-ya-vstretil-vashu-mamu" tvg-name="ещё Как я встретил вашу маму" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-kak-ya-vstretil-vashu-mamu/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Как я встретил вашу маму
+https://cdn.rostelekom-cdn.sbs/live/Ps3d9p51saeE_4v6.m3u8
+#EXTINF:-1 tvg-id="eshe-otchayannye-domohozyayki" tvg-name="ещё Отчаянные домохозяйки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-otchayannye-domohozyayki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Отчаянные домохозяйки
+https://cdn.rostelekom-cdn.sbs/live/3OrSwXBHTDxGvuFN.m3u8
+#EXTINF:-1 tvg-id="eshe-anatomiya-strasti" tvg-name="ещё Анатомия страсти" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-anatomiya-strasti/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Анатомия страсти
+https://cdn.rostelekom-cdn.sbs/live/hJ7Q3WneonQjSUeo.m3u8
+#EXTINF:-1 tvg-id="eshe-mentalist" tvg-name="ещё Менталист" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-mentalist/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Менталист
+https://cdn.rostelekom-cdn.sbs/live/Xx0-ieuGp7za1-ZB.m3u8
+#EXTINF:-1 tvg-id="eshe-kosti" tvg-name="ещё Кости" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-kosti/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кости
+https://cdn.rostelekom-cdn.sbs/live/-IY_R1oMCnGpW9C8.m3u8
+#EXTINF:-1 tvg-id="eshe-kasl" tvg-name="ещё Касл" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-kasl/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Касл
+https://cdn.rostelekom-cdn.sbs/live/w6f9aekj4glDMWKl.m3u8
+#EXTINF:-1 tvg-id="eshe-myslit-kak-prestupnik" tvg-name="ещё Мыслить как преступник" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-myslit-kak-prestupnik/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мыслить как преступник
+https://cdn.rostelekom-cdn.sbs/live/l_-ePrSYkrOGRsKL.m3u8
+#EXTINF:-1 tvg-id="eshe-vo-vse-tyazhkie" tvg-name="ещё Во все тяжкие" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-vo-vse-tyazhkie/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Во все тяжкие
+https://cdn.rostelekom-cdn.sbs/live/PGD3hz6O1oZTiRRx.m3u8
+#EXTINF:-1 tvg-id="eshe-velikolepnyy-vek" tvg-name="ещё Великолепный век" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-velikolepnyy-vek/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Великолепный век
+https://cdn.rostelekom-cdn.sbs/live/XB8bfjyWe2wifwDx.m3u8
+#EXTINF:-1 tvg-id="eshe-postuchis-v-moyu-dver" tvg-name="ещё Постучись в мою дверь" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-postuchis-v-moyu-dver/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Постучись в мою дверь
+https://cdn.rostelekom-cdn.sbs/live/muB9A9wQjSNoS5PA.m3u8
+#EXTINF:-1 tvg-id="eshe-chernaya-lyubov" tvg-name="ещё Чёрная любовь" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-chernaya-lyubov/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Чёрная любовь
+https://cdn.rostelekom-cdn.sbs/live/C_jdf1kCgU0oxF4W.m3u8
+#EXTINF:-1 tvg-id="kadr-kino" tvg-name="КАДР Кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kino/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Кино
+https://cdn.rostelekom-cdn.sbs/live/MXeF9XHjcpR-b1NV.m3u8
+#EXTINF:-1 tvg-id="kadr-hity" tvg-name="КАДР Хиты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-hity/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Хиты
+https://cdn.rostelekom-cdn.sbs/live/XEbEJPmDzFb-Y_wb.m3u8
+#EXTINF:-1 tvg-id="kadr-novinki" tvg-name="КАДР Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-novinki/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Новинки
+https://cdn.rostelekom-cdn.sbs/live/2FiHZSrR7-ZBhbXY.m3u8
+#EXTINF:-1 tvg-id="kadr-rodnoe" tvg-name="КАДР Родное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-rodnoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Родное
+https://cdn.rostelekom-cdn.sbs/live/gzTbuM_MKizPhfcY.m3u8
+#EXTINF:-1 tvg-id="kadr-sovetskoe" tvg-name="КАДР Советское" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-sovetskoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Советское
+https://cdn.rostelekom-cdn.sbs/live/ZJtWrG_0YpWHEuHL.m3u8
+#EXTINF:-1 tvg-id="kadr-detektiv" tvg-name="КАДР Детектив" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-detektiv/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Детектив
+https://cdn.rostelekom-cdn.sbs/live/r7JoSXLI8TOQ6Bb7.m3u8
+#EXTINF:-1 tvg-id="kadr-triller" tvg-name="КАДР Триллер" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-triller/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Триллер
+https://cdn.rostelekom-cdn.sbs/live/zPWW-tJa4ZswhxBB.m3u8
+#EXTINF:-1 tvg-id="kadr-uzhasy" tvg-name="КАДР Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Ужасы
+https://cdn.rostelekom-cdn.sbs/live/bIEbmHHBLl-T1ZqE.m3u8
+#EXTINF:-1 tvg-id="kadr-boevik" tvg-name="КАДР Боевик" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-boevik/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Боевик
+https://cdn.rostelekom-cdn.sbs/live/g-AGw2EP4OvsbEou.m3u8
+#EXTINF:-1 tvg-id="kadr-komediya" tvg-name="КАДР Комедия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-komediya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Комедия
+https://cdn.rostelekom-cdn.sbs/live/ngm5wF1ZWgcXuNwH.m3u8
+#EXTINF:-1 tvg-id="kadr-melodrama" tvg-name="КАДР Мелодрама" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-melodrama/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мелодрама
+https://cdn.rostelekom-cdn.sbs/live/U_txZyiVkcKvOZf0.m3u8
+#EXTINF:-1 tvg-id="kadr-drama" tvg-name="КАДР Драма" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-drama/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Драма
+https://cdn.rostelekom-cdn.sbs/live/9t3fFqQURjfkH1gY.m3u8
+#EXTINF:-1 tvg-id="kadr-fantastika" tvg-name="КАДР Фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-fantastika/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Фантастика
+https://cdn.rostelekom-cdn.sbs/live/QtqfbskitISRp7bq.m3u8
+#EXTINF:-1 tvg-id="kadr-priklyucheniya" tvg-name="КАДР Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priklyucheniya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Приключения
+https://cdn.rostelekom-cdn.sbs/live/a4nhRo601Xc9LTio.m3u8
+#EXTINF:-1 tvg-id="kadr-voennoe" tvg-name="КАДР Военное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Военное
+https://cdn.rostelekom-cdn.sbs/live/R8occPdE7CEEjtkk.m3u8
+#EXTINF:-1 tvg-id="kadr-nuar" tvg-name="КАДР Нуар" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nuar/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Нуар
+https://cdn.rostelekom-cdn.sbs/live/y3RP4IEqqJ6qWnFT.m3u8
+#EXTINF:-1 tvg-id="kadr-arthaus" tvg-name="КАДР Артхаус" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Артхаус
+https://cdn.rostelekom-cdn.sbs/live/UeRhPdXlAB7OM36F.m3u8
+#EXTINF:-1 tvg-id="kadr-kult" tvg-name="КАДР Культ" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kult/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Культ
+https://cdn.rostelekom-cdn.sbs/live/XJE3BoDscreUSPxe.m3u8
+#EXTINF:-1 tvg-id="kadr-evropa" tvg-name="КАДР Европа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-evropa/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Европа
+https://cdn.rostelekom-cdn.sbs/live/RR18vArL3yKRi_vC.m3u8
+#EXTINF:-1 tvg-id="kadr-anime" tvg-name="КАДР Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Аниме
+https://cdn.rostelekom-cdn.sbs/live/ZcHe7l63n90R1azw.m3u8
+#EXTINF:-1 tvg-id="kadr-bollivud" tvg-name="КАДР Болливуд" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Болливуд
+https://cdn.rostelekom-cdn.sbs/live/nAjzY9oU_iaK0f-O.m3u8
+#EXTINF:-1 tvg-id="kadr-turciya" tvg-name="КАДР Турция" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-turciya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Турция
+https://cdn.rostelekom-cdn.sbs/live/m3IieUUvE3aW-r-H.m3u8
+#EXTINF:-1 tvg-id="kadr-mult" tvg-name="КАДР Мульт" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mult/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мульт
+https://cdn.rostelekom-cdn.sbs/live/dlN9b_zc19rseebl.m3u8
+#EXTINF:-1 tvg-id="kadr-malyshi" tvg-name="КАДР Малыши" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-malyshi/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Малыши
+https://cdn.rostelekom-cdn.sbs/live/josLlRgte3-zuymS.m3u8
+#EXTINF:-1 tvg-id="kadr-semya" tvg-name="КАДР Семья" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-semya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Семья
+https://cdn.rostelekom-cdn.sbs/live/HyZZmNF3BeFwF6D1.m3u8
+#EXTINF:-1 tvg-id="kadr-dok" tvg-name="КАДР Док" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-dok/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Док
+https://cdn.rostelekom-cdn.sbs/live/OtK5b_57Vk63gtD0.m3u8
+#EXTINF:-1 tvg-id="kadr-nauka" tvg-name="КАДР Наука" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nauka/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Наука
+https://cdn.rostelekom-cdn.sbs/live/rCOSD0VJIkdUJ4nT.m3u8
+#EXTINF:-1 tvg-id="kadr-istoriya" tvg-name="КАДР История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - История
+https://cdn.rostelekom-cdn.sbs/live/Y6NZxDBnRmUx4fBF.m3u8
+#EXTINF:-1 tvg-id="kadr-priroda" tvg-name="КАДР Природа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priroda/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Природа
+https://cdn.rostelekom-cdn.sbs/live/QzcDFXHhtPebhHXK.m3u8
+#EXTINF:-1 tvg-id="kadr-mir" tvg-name="КАДР Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="ЧЕБУР ТЕСТ",ЧЕБУР ТВ - Мир
+https://cdn.rostelekom-cdn.sbs/live/PozL8HU5hRm1BjRO.m3u8
+
+#EXTINF:-1 group-title="ТВ ПЛЮС",Первый канал
+https://str2.tvcom.uz/111/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Первый канал HD
+https://str2.tvcom.uz/183/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Россия 1
+https://str5.tvcom.uz/2/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",НТВ
+https://str5.tvcom.uz/5/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Доктор
+https://str2.tvcom.uz/170/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Моя Планета
+https://str5.tvcom.uz/121/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",8 TV
+https://str2.tvcom.uz/151/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",365 Дней
+https://str2.tvcom.uz/48/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Бобёр
+https://str5.tvcom.uz/128/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Загородный
+https://str2.tvcom.uz/97/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Наша сибирь
+https://str5.tvcom.uz/164/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Живи
+https://str2.tvcom.uz/71/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Живи Активно
+https://str2.tvcom.uz/81/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Охота и рыбалка
+https://str5.tvcom.uz/46/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Охотник и Рыболов
+https://str5.tvcom.uz/154/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Драйв
+https://str5.tvcom.uz/77/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Авто Плюс
+https://str5.tvcom.uz/44/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Дикая Охота
+https://str5.tvcom.uz/203/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Дикая Рыбалка
+https://str5.tvcom.uz/226/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Приключения
+https://str2.tvcom.uz/159/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Точка Отрыва
+https://str5.tvcom.uz/248/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Insight TV
+https://str2.tvcom.uz/158/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Глазами Туриста
+https://str2.tvcom.uz/163/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Museum TV
+https://str5.tvcom.uz/258/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Живая Природа
+https://str5.tvcom.uz/101/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Discovery Channel
+https://str5.tvcom.uz/59/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Viasat Nature
+https://str5.tvcom.uz/141/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Viasat Explore
+https://str5.tvcom.uz/49/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Viasat History
+https://str5.tvcom.uz/50/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",National Geographic
+https://str2.tvcom.uz/20/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Nat Geo Wild
+https://str5.tvcom.uz/168/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Animal Planet
+https://str5.tvcom.uz/17/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",В мире животных
+https://str5.tvcom.uz/82/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Живая Планета
+https://str5.tvcom.uz/162/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",OCEAN TV
+https://str5.tvcom.uz/175/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Техно 24
+https://str2.tvcom.uz/45/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Арсенал
+https://str2.tvcom.uz/96/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",История
+https://str5.tvcom.uz/161/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Наука
+https://str2.tvcom.uz/123/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Первый Космический
+https://str5.tvcom.uz/155/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Тайны галактики
+https://str2.tvcom.uz/134/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Культура
+https://str2.tvcom.uz/52/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Усадьба
+https://str2.tvcom.uz/99/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Здоровое ТВ
+https://str2.tvcom.uz/73/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Кухня ТВ
+https://str2.tvcom.uz/19/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Загородная жизнь
+https://str2.tvcom.uz/132/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Вопросы и Ответы
+https://str2.tvcom.uz/74/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ZooПарк
+https://str2.tvcom.uz/89/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Домашние Животные
+https://str5.tvcom.uz/57/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Точка РФ
+https://str5.tvcom.uz/75/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",FUEL TV
+https://str5.tvcom.uz/206/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ТВЦ
+https://str5.tvcom.uz/187/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Звезда
+https://str5.tvcom.uz/54/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",МИР
+https://str2.tvcom.uz/137/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Домашний
+https://str5.tvcom.uz/103/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ТВ3
+https://str2.tvcom.uz/53/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Мужское кино
+https://str2.tvcom.uz/36/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Кинохит
+https://str2.tvcom.uz/62/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Киномикс
+https://str2.tvcom.uz/3/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Кинокомедия
+https://str2.tvcom.uz/92/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Киносвидание
+https://str5.tvcom.uz/72/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Наше Новое Кино
+https://str2.tvcom.uz/55/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Кинопремьера
+https://str5.tvcom.uz/22/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Киносемья
+https://str2.tvcom.uz/63/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Киносерия
+https://str2.tvcom.uz/93/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Родное кино
+https://str5.tvcom.uz/56/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Индийское кино
+https://str2.tvcom.uz/67/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Дом кино
+https://str5.tvcom.uz/61/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Кинопоказ
+https://str5.tvcom.uz/64/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Cinema
+https://str2.tvcom.uz/124/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Hollywood
+https://str2.tvcom.uz/133/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Star Cinema
+https://str2.tvcom.uz/228/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TV1000 Action
+https://str5.tvcom.uz/108/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TV1000
+https://str5.tvcom.uz/65/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TV1000 Русское кино
+https://str5.tvcom.uz/66/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",VIP PREMIERE
+https://str5.tvcom.uz/173/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",VIP Serial
+https://str5.tvcom.uz/234/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",VIP Comedy
+https://str5.tvcom.uz/219/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Дорама
+https://str2.tvcom.uz/80/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Bollywood
+https://str5.tvcom.uz/185/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Русский бестселлер
+https://str5.tvcom.uz/210/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Русский детектив
+https://str5.tvcom.uz/211/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Ретро ТВ
+https://str2.tvcom.uz/51/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Карусель
+https://str5.tvcom.uz/16/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Уникум
+https://str5.tvcom.uz/15/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Мульт
+https://str2.tvcom.uz/122/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Рыжий
+https://str2.tvcom.uz/98/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",СТС kids
+https://str2.tvcom.uz/135/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Da Vinci
+https://str5.tvcom.uz/109/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TiJi
+https://str5.tvcom.uz/182/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Мультиландия
+https://str2.tvcom.uz/177/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Nickelodeon
+https://str2.tvcom.uz/202/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Nicktoons
+https://str5.tvcom.uz/247/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Nick Jr
+https://str2.tvcom.uz/246/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Gulli Girl
+https://str5.tvcom.uz/186/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Капитан Фантастика
+https://str2.tvcom.uz/153/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Смайлик ТВ
+https://str2.tvcom.uz/100/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Мама
+https://str5.tvcom.uz/160/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Детский мир
+https://str5.tvcom.uz/14/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Duck TV
+https://str5.tvcom.uz/149/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",В гостях у сказки
+https://str2.tvcom.uz/152/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Сарафан
+https://str2.tvcom.uz/165/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Телекафе
+https://str2.tvcom.uz/43/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Авто 24
+https://str5.tvcom.uz/76/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Наша Тема
+https://str5.tvcom.uz/218/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Bridge TV classic
+https://str2.tvcom.uz/112/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TRT MUZIK
+https://str5.tvcom.uz/176/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",RU.TV
+https://str5.tvcom.uz/70/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",МузТВ
+https://str2.tvcom.uz/68/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Музыка Первого
+https://str2.tvcom.uz/69/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Fashion TV
+https://str5.tvcom.uz/120/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Ля-минор
+https://str2.tvcom.uz/18/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Туган Тел
+https://str2.tvcom.uz/150/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TRT AVAZ
+https://str5.tvcom.uz/116/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",МИР 24
+https://str2.tvcom.uz/138/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Qazaqstan
+https://str2.tvcom.uz/105/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",CNN International
+https://str2.tvcom.uz/147/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",РБК
+https://str2.tvcom.uz/104/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TRT HABER
+https://str2.tvcom.uz/129/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",CGTN Русский
+https://str2.tvcom.uz/87/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",CGTN
+https://str5.tvcom.uz/225/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",CNBC
+https://str2.tvcom.uz/181/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",AZ TV
+https://str5.tvcom.uz/213/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Todjikiston
+https://str5.tvcom.uz/117/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ТНВ-Планета
+https://str2.tvcom.uz/91/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Turkmenistan
+https://str2.tvcom.uz/130/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Хабар 24
+https://str5.tvcom.uz/79/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",KBS WORLD
+https://str5.tvcom.uz/115/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",NHK WORLD JAPAN
+https://str5.tvcom.uz/131/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",O'zbekiston 24
+https://str5.tvcom.uz/42/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Yoshlar
+https://str5.tvcom.uz/25/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Dasturxon TV
+https://str5.tvcom.uz/143/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",BiZ TV
+https://str5.tvcom.uz/188/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Hayot TV
+https://str5.tvcom.uz/256/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Cinemedia
+https://str5.tvcom.uz/257/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ITV Cinema
+https://str5.tvcom.uz/242/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Mahalla
+https://str5.tvcom.uz/35/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",O'zbekiston
+https://str5.tvcom.uz/24/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Nurafshon TV
+https://str5.tvcom.uz/144/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",LUX TV
+https://str5.tvcom.uz/78/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",S-Ikbol
+https://str5.tvcom.uz/171/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Ruxsor TV
+https://str5.tvcom.uz/146/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Toshkent
+https://str5.tvcom.uz/26/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TARAQQIYOT
+https://str5.tvcom.uz/119/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Vodiy TV
+https://str5.tvcom.uz/208/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",RENESSANS TV
+https://str5.tvcom.uz/145/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Uzreport
+https://str5.tvcom.uz/37/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Gold UZ TV
+https://str5.tvcom.uz/207/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",MAKON TV
+https://str5.tvcom.uz/233/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Qiziq tv
+https://str5.tvcom.uz/243/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Retro
+https://str2.tvcom.uz/244/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Muloqot TV
+https://str5.tvcom.uz/189/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",FARGONA MTRK
+https://str2.tvcom.uz/194/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",XORAZM MTRK
+https://str5.tvcom.uz/197/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",SURXONDARYO MTRK
+https://str2.tvcom.uz/196/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",QARAQALPAQSTAN MTRK
+https://str5.tvcom.uz/200/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",SAMARQAND MTRK
+https://str5.tvcom.uz/201/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",NAMANGAN MTRK
+https://str2.tvcom.uz/199/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ANDIJON MTRK
+https://str2.tvcom.uz/193/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",NAVOIY MTRK
+https://str5.tvcom.uz/191/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",QASHQADARYO MTRK
+https://str5.tvcom.uz/195/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",SIRDARYO MTRK
+https://str5.tvcom.uz/192/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",JIZZAX MTRK
+https://str2.tvcom.uz/198/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",BUXORO MTRK
+https://str5.tvcom.uz/190/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",8-TV Xorazm
+https://str2.tvcom.uz/221/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Jizzax TV
+https://str5.tvcom.uz/232/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Denov TV
+https://str5.tvcom.uz/245/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Amudaryo TV
+https://str2.tvcom.uz/223/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Nasaf TV
+https://str5.tvcom.uz/224/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Ellikqala TV
+https://str5.tvcom.uz/222/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TTV KINO
+https://str5.tvcom.uz/231/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ITV Kids
+https://str2.tvcom.uz/259/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Farovon Yurt
+https://str2.tvcom.uz/249/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ZOR TV
+https://str5.tvcom.uz/23/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",FUTBOL TV
+https://str5.tvcom.uz/33/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Sport
+https://str2.tvcom.uz/27/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Mening Yurtim
+https://str2.tvcom.uz/34/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Milliy TV
+https://str5.tvcom.uz/40/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",MYDAYTV
+https://str2.tvcom.uz/7/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Sevimli
+https://str5.tvcom.uz/38/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Kinoteatr
+https://str5.tvcom.uz/32/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TVCOM LIVE | KINO
+https://str5.tvcom.uz/999/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Biz Cinema
+https://str2.tvcom.uz/212/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Madaniyat va Marifat
+https://str2.tvcom.uz/28/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Dunyo Boylab
+https://str2.tvcom.uz/29/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",O'zbekiston tarixi
+https://str2.tvcom.uz/83/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",AQLVOY
+https://str5.tvcom.uz/140/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Bolajon
+https://str5.tvcom.uz/30/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",mimi TV
+https://str2.tvcom.uz/216/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Shifo TV
+https://str2.tvcom.uz/215/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TVCOM LIVE | KLIPLAR
+https://str2.tvcom.uz/998/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",FTV
+https://str5.tvcom.uz/39/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",NAVO
+https://str2.tvcom.uz/31/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",MUZTV UZ
+https://str5.tvcom.uz/139/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",BiZ Music
+https://str2.tvcom.uz/214/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",ITV Music
+https://str2.tvcom.uz/241/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",S-Music
+https://str2.tvcom.uz/220/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TTV Musiqa
+https://str5.tvcom.uz/229/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TTV
+https://str5.tvcom.uz/230/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",NTV
+https://str5.tvcom.uz/235/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Istiqlol TV
+https://str5.tvcom.uz/236/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Eurosport 1
+https://str2.tvcom.uz/13/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Eurosport 2
+https://str5.tvcom.uz/209/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Setanta Sports 1
+https://str5.tvcom.uz/94/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Setanta Sports 2
+https://str2.tvcom.uz/95/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",Viasat Sport
+https://str5.tvcom.uz/107/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",KHL
+https://str5.tvcom.uz/85/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",MMA-TV
+https://str2.tvcom.uz/88/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",TRACE SPORTS STARS
+https://str2.tvcom.uz/156/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+#EXTINF:-1 group-title="ТВ ПЛЮС",МАТЧ! Планета
+https://str2.tvcom.uz/169/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
+
 #EXTINF:-1 ,Смотрим (Кино и сериалы)
 #EXTGRP:Фильмовые 🎥
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
@@ -15874,113 +17043,6 @@ http://hubtv.ru/index.php?stream=aHR0cHM6Ly9jZG4tZHZyLm50di5ydS9zbGVkc3R2aWUvdHJ
 #EXTINF:-1 ,НТВ сериалы. Шеф
 #EXTGRP:Фильмовые 🎥
 http://hubtv.ru/index.php?stream=aHR0cHM6Ly9jZG4tZHZyLm50di5ydS9TaGVmL3RyYWNrcy12MWExL21vbm8udHMubTN1OA==
-
-
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Шоу Бенни Хилла
-https://rpn3.bozztv.com/dvrfl07/ushba62/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мистер Бин
-https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Маша и медведь
-https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мультфильмы
-https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 1
-https://rpn3.bozztv.com/dvrfl07/ushba98/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 2
-https://rpn3.bozztv.com/dvrfl07/ushba97/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Танцы 3
-https://rpn3.bozztv.com/dvrfl07/ushba56/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Тик Ток
-https://rpn3.bozztv.com/dvrfl07/ushba61/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Gameplay трейлеры
-https://rpn3.bozztv.com/dvrfl07/ushba44/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Спорт
-https://rpn3.bozztv.com/dvrfl07/ushba46/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Овертайм
-https://rpn3.bozztv.com/dvrfl07/ushba55/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 1
-https://rpn3.bozztv.com/dvrfl07/ushba82/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 2
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 3
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 4
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-b/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 5
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 6
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 7
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 8
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 9
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 10
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 11
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 12
-https://rpn3.bozztv.com/dvrfl07/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 13
-https://rpn3.bozztv.com/dvrfl07/ushba64/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Кинозалы 14
-https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision
-https://rpn3.bozztv.com/dvrfl07/ushba-rvision/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Motor
-https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Кинопанорама
-https://rpn3.bozztv.com/dvrfl07/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Movies
-https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Retrovision Classic
-https://rpn3.bozztv.com/dvrfl07/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 1
-https://rpn3.bozztv.com/dvrfl07/ushba-t1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 2
-https://rpn3.bozztv.com/dvrfl07/ushba-t2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 3
-https://rpn3.bozztv.com/dvrfl07/ushba-t3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 4
-https://rpn3.bozztv.com/dvrfl07/ushba-t4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 6
-https://rpn3.bozztv.com/dvrfl07/ushba-monj/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 7
-https://rpn3.bozztv.com/dvrfl07/ushba-m3/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 8
-https://rpn3.bozztv.com/dvrfl07/ushba66/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 9
-https://rpn3.bozztv.com/dvrfl07/ushba-RogerWaters/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 10
-https://rpn3.bozztv.com/dvrfl07/ushba-t5/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Музыка 11
-https://rpn3.bozztv.com/dvrfl07/ushba-m2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Blues Music
-https://rpn3.bozztv.com/dvrfl07/ushba0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Midnight Lust Music
-https://rpn3.bozztv.com/dvrfl07/ushba-midnightlustmusic/index.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Mafia
-https://rpn3.bozztv.com/dvrfl07/ushba-mafia/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Kpop Play TV
-https://rpn3.bozztv.com/dvrfl07/ushba-m4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 1
-https://rpn3.bozztv.com/dvrfl07/ushba-t8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 2
-https://rpn3.bozztv.com/dvrfl07/ushba-m6/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 3
-https://rpn3.bozztv.com/dvrfl07/ushba-m7/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 4
-https://rpn3.bozztv.com/dvrfl07/ushba-m8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 5
-https://rpn3.bozztv.com/dvrfl07/ushba-m9/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Мода 6
-https://rpn3.bozztv.com/dvrfl07/ushba-m1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Fashion TV
-https://rpn3.bozztv.com/dvrfl07/ushba93/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="📺 Usba TV" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" ,Ai Video
-https://rpn3.bozztv.com/dvrfl07/ushba-aivideo/index.m3u8
-
 
 #EXTINF:-1 group-title="С сайтов (VPN)" ,Первый канал Евразия
 https://1tvkz-stream.daitsuna.net/1tvkz/1tvkz/1tvkz/1tvkz_720/chunks.m3u8
@@ -18694,417 +19756,4 @@ http://hls.goodgame.ru/hls/9348.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/180509.m3u8
 
-#EXTINF:-1 group-title="SMAYL TV",ПЕРВЫЙ КАНАЛ HD
-http://91.205.196.7:8000/play/a014
-#EXTINF:-1 group-title="SMAYL TV",НТВ HD
-http://91.205.196.7:8000/play/a015
-#EXTINF:-1 group-title="SMAYL TV",НТВ СЕРИАЛ
-http://91.205.196.7:8000/play/a02g
-#EXTINF:-1 group-title="SMAYL TV",НТВ ПРАВО
-http://91.205.196.7:8000/play/a02f
-#EXTINF:-1 group-title="SMAYL TV",НТВ СТИЛЬ
-http://91.205.196.7:8000/play/a02e
-#EXTINF:-1 group-title="SMAYL TV",РОССИЯ 24
-http://91.205.196.7:8000/play/a013
-#EXTINF:-1 group-title="SMAYL TV",РЕН ТВ
-http://91.205.196.7:8000/play/a016
-#EXTINF:-1 group-title="SMAYL TV",ТНТ4
-http://91.205.196.7:8000/play/a018
-#EXTINF:-1 group-title="SMAYL TV",ТНТ HD
-http://91.205.196.7:8000/play/a017
-#EXTINF:-1 group-title="SMAYL TV",РОССИЯ К
-http://91.205.196.7:8000/play/a01j
-#EXTINF:-1 group-title="SMAYL TV",РТР ПЛАНЕТА
-http://91.205.196.7:8000/play/a00c
-#EXTINF:-1 group-title="SMAYL TV",NAT GEO WILD HD
-http://91.205.196.7:8000/play/a02a
-#EXTINF:-1 group-title="SMAYL TV",ANIMAL PLANET HD
-http://91.205.196.7:8000/play/a029
-#EXTINF:-1 group-title="SMAYL TV",DISCOVERY CHANNEL HD
-http://91.205.196.7:8000/play/a023
-#EXTINF:-1 group-title="SMAYL TV",NATIONAL GEOGRAPHIC
-http://91.205.196.7:8000/play/a024
-#EXTINF:-1 group-title="SMAYL TV",Охотник и рыболов HD
-http://91.205.196.7:8000/play/a028
-#EXTINF:-1 group-title="SMAYL TV",TLC HD
-http://91.205.196.7:8000/play/a027
-#EXTINF:-1 group-title="SMAYL TV",Пятый international
-http://91.205.196.7:8000/play/a039
-#EXTINF:-1 group-title="SMAYL TV",Домашний International 
-http://91.205.196.7:8000/play/a037
-#EXTINF:-1 group-title="SMAYL TV",СТС Kids international
-http://91.205.196.7:8000/play/a03a
-#EXTINF:-1 group-title="SMAYL TV",СТС international
-http://91.205.196.7:8000/play/a036
-#EXTINF:-1 group-title="SMAYL TV",Рен ТВ international 
-http://91.205.196.7:8000/play/a038
-#EXTINF:-1 group-title="SMAYL TV",EURONEWS
-http://91.205.196.7:8000/play/a00x
-#EXTINF:-1 group-title="SMAYL TV",МИР 24
-http://91.205.196.7:8000/play/a011
-#EXTINF:-1 group-title="SMAYL TV",РБК
-http://91.205.196.7:8000/play/a010
-#EXTINF:-1 group-title="SMAYL TV",МИР
-http://91.205.196.7:8000/play/a012
-#EXTINF:-1 group-title="SMAYL TV",ПЯТНИЦА
-http://91.205.196.7:8000/play/a01a
-#EXTINF:-1 group-title="SMAYL TV",СТС
-http://91.205.196.7:8000/play/a019
-#EXTINF:-1 group-title="SMAYL TV",Пятый канал
-http://91.205.196.7:8000/play/a01c
-#EXTINF:-1 group-title="SMAYL TV",ДОМАШНИЙ
-http://91.205.196.7:8000/play/a01b
-#EXTINF:-1 group-title="SMAYL TV",ТВЦ
-http://91.205.196.7:8000/play/a01g
-#EXTINF:-1 group-title="SMAYL TV",ЗВЕЗДА
-http://91.205.196.7:8000/play/a01h
-#EXTINF:-1 group-title="SMAYL TV",АВТО ПЛЮС
-http://91.205.196.7:8000/play/a026
-#EXTINF:-1 group-title="SMAYL TV",ТЕЛЕКАФЕ
-http://91.205.196.7:8000/play/a02d
-#EXTINF:-1 group-title="SMAYL TV",КУХНЯ ТВ
-http://91.205.196.7:8000/play/a02b
-#EXTINF:-1 group-title="SMAYL TV",TV1000 HD
-http://91.205.196.7:8000/play/a02j
-#EXTINF:-1 group-title="SMAYL TV",КИНОМИКС HD
-http://91.205.196.7:8000/play/a02k
-#EXTINF:-1 group-title="SMAYL TV",КИНОПРЕМЬЕРА HD
-http://91.205.196.7:8000/play/a02m
-#EXTINF:-1 group-title="SMAYL TV",МУЖСКОЕ КИНО HD
-http://91.205.196.7:8000/play/a02n
-#EXTINF:-1 group-title="SMAYL TV",Наше Новое кино
-http://91.205.196.7:8000/play/a03k
-#EXTINF:-1 group-title="SMAYL TV",ИНДИЙСКОЕ КИНО
-http://91.205.196.7:8000/play/a02q
-#EXTINF:-1 group-title="SMAYL TV",ИНДИЯ
-http://91.205.196.7:8000/play/a02r
-#EXTINF:-1 group-title="SMAYL TV",ТВ3
-http://91.205.196.7:8000/play/a02p
-#EXTINF:-1 group-title="SMAYL TV",ЕВРОКИНО HD
-http://91.205.196.7:8000/play/a02o
-#EXTINF:-1 group-title="SMAYL TV",Delta Music
-http://91.205.196.7:8000/play/a035
-#EXTINF:-1 group-title="SMAYL TV",Romance
-http://91.205.196.7:8000/play/a03j
-#EXTINF:-1 group-title="SMAYL TV",СТС KIDS
-http://91.205.196.7:8000/play/a01k
-#EXTINF:-1 group-title="SMAYL TV",BABY TV
-http://91.205.196.7:8000/play/a01p
-#EXTINF:-1 group-title="SMAYL TV",КАРУСЕЛЬ
-http://91.205.196.7:8000/play/a01o
-#EXTINF:-1 group-title="SMAYL TV",NICK JR
-http://91.205.196.7:8000/play/a01q
-#EXTINF:-1 group-title="SMAYL TV",NICKELODEON HD
-http://91.205.196.7:8000/play/a01r
-#EXTINF:-1 group-title="SMAYL TV",SONG TV Russia HD
-http://91.205.196.7:8000/play/a01x
-#EXTINF:-1 group-title="SMAYL TV",Музыка первого HD
-http://91.205.196.7:8000/play/a01y
-#EXTINF:-1 group-title="SMAYL TV",Шансон ТВ
-http://91.205.196.7:8000/play/a01w
-#EXTINF:-1 group-title="SMAYL TV",МАТЧ! БОЕЦ
-http://91.205.196.7:8000/play/a02s
-#EXTINF:-1 group-title="SMAYL TV",FAST SPORT HD
-http://91.205.196.7:8000/play/a02t
-#EXTINF:-1 group-title="SMAYL TV",EUROSPORT 1 HD
-http://91.205.196.7:8000/play/a02v
-#EXTINF:-1 group-title="SMAYL TV",EUROSPORT 2 HD
-http://91.205.196.7:8000/play/a02w
-#EXTINF:-1 group-title="SMAYL TV",МАТЧ! ПЛАНЕТА
-http://91.205.196.7:8000/play/a02u
-#EXTINF:-1 group-title="SMAYL TV",МАТЧ! ФУТБОЛ 1 HD
-http://91.205.196.7:8000/play/a02z
-#EXTINF:-1 group-title="SMAYL TV",МАТЧ! ФУТБОЛ 2 HD
-http://91.205.196.7:8000/play/a030
-#EXTINF:-1 group-title="SMAYL TV",Матч Премьер
-http://91.205.196.7:8000/play/a03l
-#EXTINF:-1 group-title="SMAYL TV",Viasat Sport
-http://91.205.196.7:8000/play/a02y
-
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Россия 1
-http://tv.ttk.mx:9001
-#EXTINF:-1 tvg-name="Матч ТВ" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч ТВ
-http://tv.ttk.mx:9002
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",НТВ
-http://tv.ttk.mx:9003
-#EXTINF:-1 tvg-name="Пятый канал" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Пятый канал
-http://tv.ttk.mx:9004
-#EXTINF:-1 tvg-name="Россия Культура" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Россия Культура
-http://tv.ttk.mx:9005
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Россия 24
-http://tv.ttk.mx:9006
-#EXTINF:-1 tvg-name="Карусель" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Карусель
-http://tv.ttk.mx:9007
-#EXTINF:-1 tvg-name="ОТР" group-title="ТАВРИДА ТЕЛЕКОМ 💮",ОТР
-http://tv.ttk.mx:9008
-#EXTINF:-1 tvg-name="ТВЦ" group-title="ТАВРИДА ТЕЛЕКОМ 💮",ТВЦ
-http://tv.ttk.mx:9009
-#EXTINF:-1 tvg-name="РЕН ТВ" group-title="ТАВРИДА ТЕЛЕКОМ 💮",РЕН ТВ
-http://tv.ttk.mx:9010
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Спас ТВ
-http://tv.ttk.mx:9011
-#EXTINF:-1 tvg-name="СТС" group-title="ТАВРИДА ТЕЛЕКОМ 💮",СТС
-http://tv.ttk.mx:9012
-#EXTINF:-1 tvg-name="Домашний" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Домашний
-http://tv.ttk.mx:9013
-#EXTINF:-1 tvg-name="ТВ-3" group-title="ТАВРИДА ТЕЛЕКОМ 💮",ТВ-3
-http://tv.ttk.mx:9014
-#EXTINF:-1 tvg-name="Пятница" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Пятница
-http://tv.ttk.mx:9015
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Звезда
-http://tv.ttk.mx:9016
-#EXTINF:-1 tvg-name="Мир" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Мир
-http://tv.ttk.mx:9017
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",ТНТ
-http://tv.ttk.mx:9018
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Муз-ТВ
-http://tv.ttk.mx:9019
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/21.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Крым 24
-http://tv.ttk.mx:9024
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/22.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Крым 1
-http://tv.ttk.mx:9132
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/евпатория-300x284.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Евпатория 24
-http://tv.ttk.mx:9177
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/555.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",555 Алушта
-http://tv.ttk.mx:9148
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/23.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Миллет
-http://tv.ttk.mx:9021
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/симф.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Симферополь 24
-http://tv.ttk.mx:9180
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/легендарный.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Легендарный 24
-http://tv.ttk.mx:9179
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/твч.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",ТВ Черноморское
-http://tv.ttk.mx:9175
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/48.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Уникум
-http://tv.ttk.mx:9026
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Мульт
-http://tv.ttk.mx:9054
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Детский мир
-http://tv.ttk.mx:9063
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Ani
-http://tv.ttk.mx:9049
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/50.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Мульт и музыка
-http://tv.ttk.mx:9045
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-19-05-895.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Viasat DaVinci
-http://tv.ttk.mx:9188
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/супергерои100х100-1.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Супергерои
-http://tv.ttk.mx:9194
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/42.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Мосфильм. Золотая коллекция
-http://tv.ttk.mx:9169
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Комедия
-http://tv.ttk.mx:9050
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Русский детектив
-http://tv.ttk.mx:9051
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Кино ТВ
-http://tv.ttk.mx:9046
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Кинопоказ
-http://tv.ttk.mx:9150
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Русский иллюзион
-http://tv.ttk.mx:9027
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Иллюзион+
-http://tv.ttk.mx:9028
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Еврокино
-http://tv.ttk.mx:9030
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Русский бестселлер
-http://tv.ttk.mx:9043
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Русский роман
-http://tv.ttk.mx:9042
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Настоящее страшное телевидение
-http://tv.ttk.mx:9057
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",TV XXI
-http://tv.ttk.mx:9067
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Cinema
-http://tv.ttk.mx:9053
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/35.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Победа
-http://tv.ttk.mx:9149
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Киносемья
-http://tv.ttk.mx:9161
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Кинопремьера
-http://tv.ttk.mx:9162
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Кинохит
-http://tv.ttk.mx:9163
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Киносвидание
-http://tv.ttk.mx:9164
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Мужское кино
-http://tv.ttk.mx:9165
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/киноужас100х100-2-1.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Киноужас
-http://tv.ttk.mx:9193
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Киномикс
-http://tv.ttk.mx:9199
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",А1
-http://tv.ttk.mx:9155
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/115.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",А2
-http://tv.ttk.mx:9156
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",TV1000
-http://tv.ttk.mx:9181
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",TV1000 Action
-http://tv.ttk.mx:9182
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",TV1000 Русское Кино
-http://tv.ttk.mx:9183
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/25.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",НТВ-хит
-http://tv.ttk.mx:9173
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/29-1.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Театр
-http://tv.ttk.mx:9061
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",RU.TV
-http://tv.ttk.mx:9089
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",ТНТ-Музыка
-http://tv.ttk.mx:9023
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/75.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",О!2
-http://tv.ttk.mx:9059
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Шансон
-http://tv.ttk.mx:9062
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/80.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Восток ТВ
-http://tv.ttk.mx:9064
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Viasat Nature
-http://tv.ttk.mx:9186
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Viasat History
-http://tv.ttk.mx:9185
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Viasat Explorer
-http://tv.ttk.mx:9184
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Охота и рыбалка
-http://tv.ttk.mx:9034
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/58.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Зоо Парк
-http://tv.ttk.mx:9029
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Домашние животные
-http://tv.ttk.mx:9035
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Авто 24
-http://tv.ttk.mx:9031
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Драйв
-http://tv.ttk.mx:9039
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Ретро
-http://tv.ttk.mx:9032
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Психология 21
-http://tv.ttk.mx:9033
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Здоровое ТВ
-http://tv.ttk.mx:9036
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/57.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Доктор
-http://tv.ttk.mx:9058
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Вопросы и ответы
-http://tv.ttk.mx:9038
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Наука 2.0
-http://tv.ttk.mx:9041
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/изображение_viber_2021-12-17_18-24-29-964.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Звезда плюс
-http://tv.ttk.mx:9192
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",История
-http://tv.ttk.mx:9048
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/117.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Ратник
-http://tv.ttk.mx:9106
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Мама
-http://tv.ttk.mx:9055
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Техно 24
-http://tv.ttk.mx:9056
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/59.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Тайны галактики
-http://tv.ttk.mx:9071
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Загородная жизнь
-http://tv.ttk.mx:9157
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Усадьба ТВ
-http://tv.ttk.mx:9037
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Моя планета
-http://tv.ttk.mx:9040
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Беларусь 24
-http://tv.ttk.mx:9090
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/109.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Белрос
-http://tv.ttk.mx:9139
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Москва Доверие
-http://tv.ttk.mx:9091
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/89.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Большая Азия
-http://tv.ttk.mx:9146
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Москва-24
-http://tv.ttk.mx:9097
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",ЛДПР-ТВ
-http://tv.ttk.mx:9101
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",ВМЕСТЕ.РФ
-http://tv.ttk.mx:9103
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Красная линия
-http://tv.ttk.mx:9102
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Ностальгия
-http://tv.ttk.mx:9195
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Сарафан
-http://tv.ttk.mx:9044
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Ю
-http://tv.ttk.mx:9072
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",СТС Love
-http://tv.ttk.mx:9104
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",ТНТ4
-http://tv.ttk.mx:9098
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/5-1.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Суббота
-http://tv.ttk.mx:9105
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Че
-http://tv.ttk.mx:9141
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/62.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Точка отрыва
-http://tv.ttk.mx:9151
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Точка ТВ
-http://tv.ttk.mx:9073
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Подмосковье 360
-http://tv.ttk.mx:9052
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/88.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Мир24
-http://tv.ttk.mx:9025
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",РБК
-http://tv.ttk.mx:9096
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/108.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Канал 8
-http://tv.ttk.mx:9134
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Russia Today
-http://tv.ttk.mx:9130
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",7 ТВ
-http://tv.ttk.mx:9172
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Открытый мир
-http://tv.ttk.mx:9191
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/kalei.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Калейдоскоп
-http://tv.ttk.mx:9076
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Боец
-http://tv.ttk.mx:9107
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/мма100х100-1.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",ММА
-http://tv.ttk.mx:9196
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Футбол
-http://tv.ttk.mx:9065
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч ИГРА
-http://tv.ttk.mx:9152
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч АРЕНА
-http://tv.ttk.mx:9153
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/79-1.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч СТРАНА
-http://tv.ttk.mx:9154
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч футбол1 SD
-http://tv.ttk.mx:9108
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч футбол2 SD
-http://tv.ttk.mx:9111
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч футбол3 SD
-http://tv.ttk.mx:9112
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Viasat Sport
-http://tv.ttk.mx:9187
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Первый HD
-http://tv.ttk.mx:9093
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Россия-1 HD
-http://tv.ttk.mx:9075
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч ТВ HD
-http://tv.ttk.mx:9094
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",НТВ HD
-http://tv.ttk.mx:9127
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",ТНТ HD
-http://tv.ttk.mx:9128
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/360.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",360 HD
-http://tv.ttk.mx:9088
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Русский экстрим HD
-http://tv.ttk.mx:9095
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Мульт HD
-http://tv.ttk.mx:9086
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Кино ТВ HD
-http://tv.ttk.mx:9113
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Русский роман HD
-http://tv.ttk.mx:9085
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/90.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Живая природа HD
-http://tv.ttk.mx:9066
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",Планета HD
-http://tv.ttk.mx:9087
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/101.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",РТ ДОК HD
-http://tv.ttk.mx:9100
-#EXTINF:-1 group-title="ТАВРИДА ТЕЛЕКОМ 💮",МИР HD
-http://tv.ttk.mx:9140
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/119.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч футбол1 HD
-http://tv.ttk.mx:9114
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/120.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч футбол2 HD
-http://tv.ttk.mx:9115
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/121.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч футбол3 HD
-http://tv.ttk.mx:9116
-#EXTINF:-1 tvg-logo="https://tavrida-telecom.ru/wp-content/uploads/2025/02/81.png" group-title="ТАВРИДА ТЕЛЕКОМ 💮",Матч Премьер
-http://tv.ttk.mx:10000
 

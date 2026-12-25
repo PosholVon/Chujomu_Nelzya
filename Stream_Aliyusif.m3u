@@ -311,11 +311,107 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275542&exte
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="🇦🇿 Azərbaycan 🇦🇿",VIZYON 2
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275539&extension=ts&play_token=Ggsjm8WaZW
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/NjHpHfvc/TRT-logo-(2018-)-svg.webp" group-title="🇦🇿 Azərbaycan 🇦🇿",TRT NOSTALJİ
-https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Kurtlar Vadisi 
+
+
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kKB21USxEgVZCcJsgoXGh1qx1DQgSgfn6hz3r-1HDv9dI", Gülşah film 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/gulsahfilm.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_vVKzWpm_LEriWFQTewLrMlSp0Et6frUrXP7qagTrpGE",Arzufilm
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/arzufilm.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/t4dFTfT5/file-00000000d8b0820aa890029a65dcc789.png", Şaban 1
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/sabantv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/t4dFTfT5/file-00000000d8b0820aa890029a65dcc789.png", Şaban 2
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/sabantv2.m3u8
+#EXTINF:-1 tvg-name="Restorasyonlu Yeşilçam 02" tvg-logo="http://51.38.111.128/poster/logo/yesilcam3.png" ,Yeşilcam
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/yesilcam.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/tql8fK5S3O4w5ONQcdlOqYkpy_BKAq1wcTt7GilOGf3GpkhdeqIw5f55YI1ZDo_p5_DcoDyB1A",Kurtlar Vadisi 
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://raw.githubusercontent.com/sunarproje/yt/main/streams/kurtlar-vadisi-pusu.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Çiçek taksi 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/cicek-taksi.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Cennet mahallesi 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/cennet-mahallesi.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Alti ustu İstanbul
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/alti-ustu-istanbul.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/PDEALCyyxr3iZ2OpX4_vl5lQ5-7FaoRvihttV9R_gQcKCF7Q1RR7bGozobj9Ghh6ltkb_t8I",Aski memnu
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/aski-memnu.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png", Bizimkiler 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/bizimkiler.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png", Doktorlar 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/doktorlar.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Emret komutanım 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/emret-komutanim.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Fatmagülün suçu ne 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/fatmagulun-sucu-ne.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Gönül dağı 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/gonuldagi.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Güldür güldür 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/guldur-guldur.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Kizilcik şerbeti
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/kizilcil-serbeti.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Kuzey güney 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/kuzey-guney.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Leyla ile mecnun
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/leyla-ile-mecnun.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Mehmet fatihler sultanı 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/mehmed-fetihler-sultani.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/epBgDKt7X076kstrFPsFyBPg1qKh1g3t6TC58kMitJvnDUiHd2XGFUuVJz1Ons0YIywZo5v-uQ",Muhteşem yüzyıl 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/muhtesem-yuzyil.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nZ3O2m76f5kZZZLC5XKkAgUzq4AaEEuT7UyquE2EVgBw", Seksenler 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/seksenler.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Sakarya fırat 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/sakarya-firat.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Sifir bir 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/sifirbir.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Sihirli annem 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/sihirli-annem.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Sokağın çocukları 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/sokagin-cocuklari.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Söz 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/soz.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Tasacak bu deniz 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/tasacak-bu-deniz.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Yalan dünya 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/yalan-dunya.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/haTDIRamfCjs53RVuK8hHLD4V0z0Y5ZKrf20BEzGvZExlGa9D89RZkeD7Cx_XsbJnPHBC9qTxQ",Yaprak dökümü
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/yaprak-dokumu.m3u8
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/f-uSffpGIqYV1DDww_6wa8wtgNvH3ujCNzCeDyk8jpTqvU-aazkDwSg59DolP5kRmyr6gqSs",Yeddi numara
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/yedi-numara.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5NqDy2Z1/In-Shot-20260901-195625661.png",Zengin kız 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://raw.githubusercontent.com/sunarproje/yt/refs/heads/main/streams/zenginkiz.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NjHpHfvc/TRT-logo-(2018-)-svg.webp" group-title="🇦🇿 Azərbaycan 🇦🇿",TRT NOSTALJİ
+https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/dizi-tv/playlist/0.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/13GwQ7tv/In-Shot-20251110-163703864.png",Zalım İstanbul-dizi
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://demiroren.daioncdn.net/wdaa1icvrx6m7uadvqs0dw/zalim_istanbul_dizi/playlist.m3u8?app=kanald_web&ce=3?=.m3u8

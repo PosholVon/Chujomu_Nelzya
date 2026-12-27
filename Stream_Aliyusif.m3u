@@ -82,7 +82,7 @@ http://217.117.29.109/haciqabultv/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MGQFHKLq/file-000000009c24820ab4509b5b8edc12a3.png", FilmBox 
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://livetvplus.online/FilmBox/watch.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/057PFnLT/file-00000000fbec9246a2bc70c192abc310.png",MoveMax Azərbaycan 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/057PFnLT/file-00000000fbec9246a2bc70c192abc310.png",Cinemax Azərbaycan 
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://217.117.29.109/cinemax/stream.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/VLn8Qx0Q/file-00000000cd28820aa14ef4364f69d2ca.png",Sima tv 1
@@ -105,12 +105,13 @@ https://ip100.radyotelekomtv.com:3274/hybrid/play.m3u8
 http://80.69.59.104:8090/index.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/WbDzWXbq/In-Shot-20260806-202852487.png" group-title="🇦🇿 Azərbaycan 🇦🇿",RIHAT TV 
 https://zemmedya.com/free/hls/zem/RihatTv.m3u8
+#EXTINF:0 tvg-logo="https://i.postimg.cc/WbDzWXbq/In-Shot-20260806-202852487.png" group-title="🇦🇿 Azərbaycan 🇦🇿",RIHAT TV  HD
 http://217.117.29.109/rihat-tv/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/gdndccts.png", Diginet Cinema tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://217.117.29.109/diginet-cinema-tv/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/n2krlobko.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SERXAN TV
-http://217.117.29.109/serxan-tv/stream.m3u8
+http://135.126.219.46/live/skylink.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KjpNJBrR/file-00000000c854920a9cc09423cf04021b.png", HTV sinema
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://217.117.29.109/htvazerbaycan/stream.m3u8
@@ -164,14 +165,15 @@ https://catcast.ismailturret.workers.dev/sirius_az_film.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/pCE1b.png", Fix tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://yayin.venomlink.com/live/mystream/main_stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rF7fPTjn/file-000000001aa882108140454eaf7b54f4.png",Vibe Tv
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+http://205.209.96.229/live/vibetv.m3u8
 #EXTINF:0 tvg-logo="",Mehzam tv
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 http://165.140.240.173/live/kanal.m3u8
 #EXTINF:0 tvg-logo="",MehzamPlus
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://mehzamplus.zemmedya.online/hls/yayin/index.m3u8
-
-https://cdn4.yayin.com.tr/rihattv/tracks-v1a1/mono.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/Wztwp8Mn/In-Shot-20260807-111425434.png" group-title="🇦🇿 Azərbaycan 🇦🇿",Mr Bean 
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
 #EXTINF:0 tvg-logo="",Vision West
@@ -185,34 +187,38 @@ http://45.88.139.156/d/live/out.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/kfv7whsz.png" group-title="🇦🇿 Azərbaycan 🇦🇿",MYWAY TV
 http://45.88.139.140/d/live/out.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/3icgicbl.png" group-title="🇦🇿 Azərbaycan 🇦🇿",YSM1
-https://cdn4.yayin.com.tr/ysmtv/video.m3u8
+http://217.117.29.109/ysmtv1.m3u8
 #EXTINF:-1 tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR1.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR 1
-https://supermedya.grubu.workers.dev/super_star1/playlist.m3u8
+http://217.117.29.109/super_star1.m3u8
 #EXTINF:-1 tvg-id="3"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR2.png"group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR2
-https://supermedya.grubu.workers.dev/super_star2/playlist.m3u8
+http://217.117.29.109/super_star2.m3u8
 #EXTINF:-1 tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR3.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR 3
-https://supermedya.grubu.workers.dev/super_star3/playlist.m3u8
+http://217.117.29.109/super_star3.m3u8
 #EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR4.png"group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR4
-https://supermedya.grubu.workers.dev/super_star4/playlist.m3u8
+http://217.117.29.109/super_star4.m3u8
 #EXTINF:-1 tvg-logo="https://ia903105.us.archive.org/28/items/trliste/SUPER_STAR5.png" group-title="🇦🇿 Azərbaycan 🇦🇿",SÜPER STAR5
-https://supermedya.grubu.workers.dev/super_star5/playlist.m3u8
-#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://ia903105.us.archive.org/28/items/trliste/TBRT.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TÜRKÜYE BAYRAK RADYO TV PİREMİUM
-https://supermedya.grubu.workers.dev/tbrt/playlist.m3u8
+http://217.117.29.109/super_star5.m3u8
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://i.zemmedya.com/7OZehBAH.gif",TBRT
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+http://217.117.29.109/tbrt.m3u8
+#EXTINF:-1 tvg-id="1MEDYA"tvg-logo="https://i.zemmedya.com/bXtm6XSg.gif",HÇRT
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+http://217.117.29.109/tele19.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/nhkwmrjm.png" group-title="🇦🇿 Azərbaycan 🇦🇿",TUVANA TV
 https://ip100.radyotelekomtv.com:3730/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/2w6aafje.png",TELE 19
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://supermedya.grubu.workers.dev/tele19/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim ip.com/0zitziv9.png",CTV
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/anon/2026-12-10-47c943a3-6ab6-4250-988d-ac177b880aa9.jpg",CTV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://ctv.zemmedya.online/hls/yayin/index.m3u8
-#EXTINF:-1 tvg-logo="https://surmelitv.com/site-gorselleri/logo-baacf34096c604ee73b6d63.png",SURMELİ TV
+#EXTINF:-1 tvg-logo="https://surmelitv.com/site-gorselleri/logo-baacf34096dc604ee73b6d63.png",SURMELİ TV
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://surmelitv.com/paylasim/canli.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KLhBkdx.png", cine 1
 #EXTGRP:🇦🇿 Azərbaycan 🇦🇿
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8
-#EXTINF:-1 tvg-logo="https://" group-title="🇦🇿 Azərbaycan 🇦🇿",Esma_tv 
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/lelquuhz.png"  group-title="🇦🇿 Azərbaycan 🇦🇿",Esma_tv 
 http://217.117.29.109/esma-tv/stream.m3u8
 #EXTINF:-1 tvg-id="3"tvg-logo="https://"group-title="🇦🇿 Azərbaycan 🇦🇿",DENGE ZELAL TV 
 https://dengetv.ozelip.com:3143/live/dengelive.m3u8

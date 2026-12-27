@@ -174,7 +174,12 @@ https://mehzamplus.zemmedya.online/hls/yayin/index.m3u8
 https://cdn4.yayin.com.tr/rihattv/tracks-v1a1/mono.m3u8
 #EXTINF:0 tvg-logo="https://i.postimg.cc/Wztwp8Mn/In-Shot-20260807-111425434.png" group-title="🇦🇿 Azərbaycan 🇦🇿",Mr Bean 
 https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8
-
+#EXTINF:0 tvg-logo="",Vision West
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+https://tv156.radyotelekom.com.tr:3852/stream/play.m3u8
+#EXTINF:0 tvg-logo="", Egemenli tv 
+#EXTGRP:🇦🇿 Azərbaycan 🇦🇿
+http://217.117.29.109/egemenli-k-mi-lleti-n-tv/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/kb7vlutw.png" group-title="🇦🇿 Azərbaycan 🇦🇿",MYWAY TV 2
 http://45.88.139.156/d/live/out.m3u8
 #EXTINF:-1 tvg-logo="https://i.hizliresim.com/kfv7whsz.png" group-title="🇦🇿 Azərbaycan 🇦🇿",MYWAY TV

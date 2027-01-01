@@ -671,7 +671,7 @@ https://catcast.ismailturret.workers.dev/alvinmusic.m3u8
 https://catcast.ismailturret.workers.dev/viva-tvrussia.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.live.knmusictv.com/wp-content/themes/live.tv/logo1.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", KN music box
-https://cdn4.yayin.com.tr/kntv/video.m3u8
+https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="http://team.ga/images/chIcons/2957.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", Könül music
 https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pXQ8b7b4/icon.png"  group-title="🇦🇿 Azərbaycan 🇦🇿", Ayaz TV
